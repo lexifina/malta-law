@@ -17,8 +17,6 @@ study for the Preparatory Course they are following.
 6. Students shall be considered as having successfully
 completed the Preparatory Course if they obtain all the credits as outlined in the programme of study and obtain an average mark of 55%.
 7. The provisions regarding assessment, progression and
-successful completion of the Preparatory Course, and any other provisions not outlined in this Appendix to these bye-laws shall be those stipulated in the Principal Regulations and shall apply B.SC. (HONS) - UNDER THE AUSPICES OF
-[S.L.327.269 THE FACULTY OF HEALTH SCIENCES 7
-mutatis mutandis.
+successful completion of the Preparatory Course, and any other provisions not outlined in this Appendix to these bye-laws shall be those stipulated in the Principal Regulations and shall apply mutatis mutandis.
 - Added by: L.N. 354 of 2020.
 - Amended by: L.N. 20 of 2021; L.N. 179 of 2023; L.N. 243 of 2024; L.N. 117 of 2025; L.N. 12 of 2026.
