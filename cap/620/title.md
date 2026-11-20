@@ -7,4 +7,4 @@ exercise by or on behalf of that Office of regulatory functions
 regarding the screening mechanism of foreign direct investments in Malta on grounds of security or public order, and to make provisions
 with respect to matters ancillary thereto or connected therewith.
 11th October, 2020
-ACT LX of 2020.
+ACT LX of 2020, as amended by Act XXI of 2026.
