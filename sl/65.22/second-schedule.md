@@ -1,65 +1,105 @@
 ## SECOND SCHEDULE
 ## Total Number
-## Number of penalties imposed, according to penalty type
-## E S T IM AT E D TOTAL Q UAN TI T Y O F DANGEROUS GOODS TRANSPORTED BY ROAD:
 ## (1) For the purposes of this Part the country of registration is that of the motor vehicle.
 ## (2) In the event that there are several infringements per transport unit, only the most serious risk category (as indicated under item 32 in the First Schedule) shall be applied.
 # second-schedule
 (Regulation 13)
-PART I
-INFRINGEMENTS
-The following non-exhaustive list, classified into three risk categories (Category 1 being the most serious), gives a guideline on what is to be regarded as infringement.
-The determination of the appropriate risk category must take account of the particular circumstances and be left to the discretion of the enforcing body/officer at the roadside.
-Failures that are not listed under the risk categories shall be classified according to the descriptions of the categories.
-In the event there are several infringements per transport unit, only the most serious risk category (as indicated under item 32 in the First Schedule) shall be applied for reporting purposes (Part II of this Schedule)
+Part I
+BREACHES
+For the purposes of these regulations, the following non-exhaustive list, divided into three (3) risk categories, where category I which poses the highest risk, provides guidance on what shall be regarded as a breach.
+The appropriate risk category shall be determined by taking into account the particular circumstances of a breach and at the discretion of the enforcing body or officer, meaning that the risk category of a breach may be upgraded or downgraded.
+Breaches that are not listed shall be classified in accordance with the descriptions of the risk categories.
+Where there are several breaches for every transport unit, only the most serious risk category shall be applied for reporting purposes, in conformity with the form Checks on the Transport of Dangerous Goods by Road established in Part II.
 1. Risk Category I
-Where failures to comply with relevant ADR provisions create a high-level risk of death, serious personal injury or significant damage to the environment such failures would normally lead to taking immediate and appropriate corrective measures such as immobilization of the vehicle.
-Failures are: 1. The dangerous goods being carried are prohibited for transport
-2. Leakage of dangerous substances
-3. Carriage by a prohibited mode or an inappropriate means of transport
-4. Carriage in bulk in a container which is not structurally serviceable
-5. Carriage in a vehicle without an appropriate certificate of approval
-6. Vehicle no longer complies with the approval standards and presents an immediate danger (otherwise it goes in risk category II)
-7. Non-approved packaging is used
-8. Packaging does not conform to the applicable packing instruction
-9. The special provisions for mixed packing have not been complied with
-10. The rules governing the securing and stowage of the load have not been complied with
-11. The rules governing mixed loading of packages have not been complied with
-12. The permissible degrees of filling of tanks or packages have not been complied with
-13. The provisions limiting the quantities carried in one transport unit have not been complied with
-14. Carriage of dangerous goods without any indication of their presence (e.g. documents, marking and labelling on the packages, placarding and marking on the vehicle)
-15. Carriage without any placarding and marking on the vehicle
-16. Information relevant to the substance being carried enabling determination of a risk category I offence is missing (e.g. UN number, proper shipping name, packing group)
-17. Driver does not hold a valid vocational certificate
-18. Fire or an unprotected light is being used
-19. The ban on smoking is not being observed.
+This concerns breaches of ADR provisions which carry a high risk of death, serious personal injury or significant damage to the environment. If observed during roadside checks, such breaches would generally lead to immediate and appropriate corrective measures, such as the immobilisation of the vehicle. If observed during checks carried out at premises, such breaches would generally be subject to other appropriate measures.
+Failures in this category include:
+a. carriage of dangerous goods the carriage of which is prohibited;
+b. carriage of dangerous goods in a prohibited or unapproved means of
+containment, endangering lives or the environment to such an extent that a decision is taken to immobilise the vehicle;
+c. carriage of dangerous goods without identification on the vehicle,
+endangering lives or the environment to such an extent that a decision is taken to immobilise the vehicle;
+d. leakage of dangerous goods;
+e. carriage by a prohibited mode;
+f. carriage in bulk in a vehicle or container which is not structurally
+serviceable;
+g. carriage in a vehicle without an appropriate certificate of approval;
+[S.L.65.22 18 (CARRIAGE OF DANGEROUS GOODS BY ROAD)
+h. operation of a vehicle which no longer complies with approval standards and presents an immediate danger, otherwise it shall be classified in Risk Category II;
+i. use of unapproved packages, tanks, containers or vehicles;
+j. use of packaging which does not comply with the applicable packing instructions; use of tanks, vehicles and containers which do not comply with the applicable provisions;
+k. failure to comply with special provisions for mixed packing;
+l. failure to comply with rules governing the securing and stowage of loads;
+m. failure to comply with rules on foodstuffs, other articles of consumption and animal feeds;
+n. failure to comply with rules governing mixed loading of packages;
+o. failure to comply with provisions limiting quantities authorised for carriage in one transport unit, including permissible degrees of filling tanks or packages;
+p. carriage of dangerous goods without the necessary documents available on board or in an appropriate electronic format, if allowed;
+q. carriage of dangerous goods in packages not bearing the necessary marking, labelling or other identification signs;
+r. carriage of dangerous goods without any placarding, marking (including orange-coloured plate marking) or other identification signs on the vehicle;
+s. incomplete or incorrect information concerning the substance being carried, enabling determination of a Risk Category I breach, for example, the United Nations numbers referred to in Annexes A and B of the ADR, proper shipping name, packing group;
+t. valid vocational training certificate not held by a driver;
+u. use of fire or unprotected light;
+v. failure to observe smoking ban;
+w. failure to appoint safety adviser for each undertaking, when required;
+x. failure to comply with ADR 1.10 on security provisions, when required.
 2. Risk Category II
-Where failures to comply with relevant ADR provisions create a risk of personal injury or damage to the environment such failures would normally lead to taking appropriate corrective
 [S.L.65.22 (CARRIAGE OF DANGEROUS GOODS BY ROAD) 19
-measures such as requiring rectification at the site of control if possible and appropriate, but at the completion of the current transport movement at the latest.
-Failues are: 1. The transport unit comprises more than one trailer`semi-trailer
-2. Vehicle no longer complies with the approval standards but does not present an immediate danger
-3. The vehicle is not carrying operational fire extinguishers as required: a fire extinguisher can still be deemed operational if only the prescribed seal and`or the expiry date are missing; however, this does not apply if the fire extinguisher is visibly no longer operational, e.g. pressure gauge at 0
-4. The vehicle does not carry the equipment required in the ADR or in the instruction in writing
-5. Test and inspection dates and use periods of packaging , IBCs or large packaging have not been complied with
-6. Packages with damaged packaging, IBCs or large packaging or damaged uncleaned empty packaging are being carried
-7. Carriage of packaged goods in a container which is not structurally serviceable
-8. Tanks/tank containers (including ones that are empty and uncleaned) have not been closed properly
-9. Carriage of a combination packaging with an outer packaging which is not closed properly
-10. Incorrect labelling, marking or placarding
-11. There are no instructions in writing conforming to the ADR, or the instructions in writing are not relevant to the goods carried
-12. The vehicle is not properly supervised or parked.
+This concerns breaches of ADR provisions which carry a risk of personal injury or damage to the environment. If observed during roadside checks, such breaches shall generally lead to appropriate corrective measures such as rectification on the spot where feasible, otherwise not later than on completion of the current transport operation. If observed during checks at premises, these breaches shall generally be subject to other appropriate measures.
+Failures in this category include:
+a. operation of a transport unit comprising more than one trailer / semi-
+trailer;
+b. operation of a vehicle which no longer complies with approval
+standards but does not present an immediate danger;
+c. failure to carry operational fire extinguishers as required on board a
+vehicle; fire-fighting equipment not compliant with specific provisions;
+d. failure to carry equipment required in accordance with the ADR or
+in instructions in writing on board a vehicle;
+e. failure to comply with test and inspection dates and periods of use
+for packaging, intermediate bulk containers (IBCs), large packaging, tanks, vehicles or containers;
+f. carriage of packages with damaged packaging, IBCs or large
+packaging, or carriage of damaged, empty and uncleaned packaging;
+g. carriage of packaged goods in a vehicle or container which is not
+structurally serviceable;
+h. failure to properly close tanks / tank containers, vehicles, containers
+or packages, including ones that are empty and uncleaned;
+i. packages, tanks, vehicles and, or containment have incorrect
+labelling, marking, including orange-coloured plate marking, placarding or other identification signs;
+j. no instructions in writing in accordance with the ADR;
+k. failure to properly supervise or park a vehicle;
+l. carriage of persons, other than crew members, in transport units
+carrying dangerous goods;
+m. failure to comply with regulatory provisions established in ADR
+7.5.10 on precautions to be taken against electrostatic charges during filling and emptying operations;
+n. failure to comply with regulatory provisions on arrival at loading
+and unloading sites;
+[S.L.65.22 20 (CARRIAGE OF DANGEROUS GOODS BY ROAD)
+o. failure to comply with regulatory provisions on the safety adviser's
+role, duties and certificates for each undertaking, when required;
+p. failure to comply with regulatory provisions on the minimum
+retention period for the dangerous goods transport document and additional information and documentation as specified in the ADR;
+q. failure to comply with regulatory provisions on the training of
+persons involved in the carriage of dangerous goods;
+r. failure to submit required documents and, or reports to the
+competent authorities.
 3. Risk Category III
-Where failures to comply with relevant provisions result in a low level of risk of personal injury or damage to the environment and where appropriate corrective measures do not need to be taken at the roadside but can be addressed at a later date at the undertaking.
-Failures are: 1. The size of placards or labels or the size of letters, figures or symbols on placards or labels does not comply with the regulations
-2. Information in the transport documentation other than that in risk category I/(16) is not available
-3. The training certificate is not on board the vehicle but there is evidence that the driver holds it.
+This concerns breaches of ADR provisions which carry a low risk of personal injury or damage to the environment and where appropriate corrective measures do not need to be taken at the roadside but may be taken at a later date by the undertaking. If observed during checks at premises, these breaches shall generally be subject to other appropriate measures.
+Failures in this category include:
+a. failure to comply with regulations on the size of placards or labels or
+the size of letters, figures or symbols on placards or labels;
+b. information not available in transport documentation, with the
+exception of information falling under Risk Category I;
+c. failure to carry a training certificate on board a vehicle but evidence
+that one is held by the driver;
+d. a means of identification, with a photograph, not carried by each
+member of the vehicle crew;
+e. failure to properly affix placarding and marking, including orange-
+coloured plate marking or other identification signs;
+f. late submission of required documents and, or reports to the
+competent authorities.
+[S.L.65.22 (CARRIAGE OF DANGEROUS GOODS BY ROAD) 21
 Part 2
 Form for the report to be sent to the European Commission
 concerning infringements and penalties
 Country: .......................................................................Year: .............................................
 CHECKS ON THE TRANSPORT OF DANGEROUS GOODS BY ROAD
-[S.L.65.22 20 (CARRIAGE OF DANGEROUS GOODS BY ROAD)
+[S.L.65.22 22 (CARRIAGE OF DANGEROUS GOODS BY ROAD)
 -----------------------------------
-[S.L.65.22 (CARRIAGE OF DANGEROUS GOODS BY ROAD) 21
-- Substituted by: L.N. 349 of 2005.
