@@ -28,8 +28,8 @@ i) verification that employees involved in the transport, loading or unloading o
 dangerous goods have detailed operational procedures and instructions;
 j) the introduction of measures to increase awareness of the risks inherent in the
 transport, loading and unloading of dangerous goods;
+[S.L.65.22 (CARRIAGE OF DANGEROUS GOODS BY ROAD) 23
 k) the implementation of verification procedures to ensure the presence on board
 means of transport of the documents and safety equipment which must accompany transport and the compliance of such documents and equipment with the regulations;
 l) the implementation of verification procedures to ensure compliance with the
 rules governing loading and unloading.
-[S.L.65.22 22 (CARRIAGE OF DANGEROUS GOODS BY ROAD)

@@ -17,20 +17,15 @@ and pressurized equipment: i. types of packaging, codification and marking; ii. 
 c. references in transport documents:
 i. information in the transport document; and ii. the consignor's declaration of conformity;
 d. the method of consignment and restrictions on dispatch:
-i. full load; ii. bulk transport; iii. transport in large bulk containers; iv. container transport; v. transport in fixed and removable tanks; vi. the transport of passengers;
-vii. prohibitions and precautions relating to mixed loading;
-viii. the segregation of substances;
-ix. limits on the quantities carried and quantities exempt;
-e. handling and stowage:
-i. loading and unloading (filling ratios); ii. stowage and segregation; iii. cleaning and/or degassing before loading and after unloading; iv. crews: vocational training;
-f. vehicle papers:
+i. full load; ii. bulk transport; iii. transport in large bulk containers; [S.L.65.22 24 (CARRIAGE OF DANGEROUS GOODS BY ROAD)
+iv. container transport; v. transport in fixed and removable tanks; vi. the transport of passengers; vii. prohibitions and precautions relating to mixed loading; viii. the segregation of substances; ix. limits on the quantities carried and quantities exempt; e. handling and stowage:
+i. loading and unloading (filling ratios); ii. stowage and segregation; iii. cleaning and/or degassing before loading and after unloading; iv. crews: vocational training; f. vehicle papers:
 1. the transport document,
 2. written instructions,
 3. the vehicle-approval certificate,
 4. the vehicle driver's training certificate,
 5. the attestation of training in inland waterway transport,
-[S.L.65.22 (CARRIAGE OF DANGEROUS GOODS BY ROAD) 23
 6. copies of any derogations,
 7. other documents,
 8. safey instructions: implementation of the instructions and driver-protection equipment; g. surveillance obligations: parking; h. traffic and navigation regulations and restrictions; i. operational and accidental discharges of pollutants; j. requirements relating to transport equipment.
-[S.L.65.22 24 (CARRIAGE OF DANGEROUS GOODS BY ROAD)
+[S.L.65.22 (CARRIAGE OF DANGEROUS GOODS BY ROAD) 25
