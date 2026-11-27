@@ -12,10 +12,12 @@ biological process for the production of pharmaceutical products including inter
 waste €10,000 for recovery operations 5.2 Disposal or recovery of waste in €10,000 for incineration of only
 waste incineration plants or in waste non-hazardous waste coincineration plants €20,000 in all other cases 5.3 Disposal or recovery of non- €10,000
 hazardous waste, excluding point
-(b)(i)(iv) below 5.3 (b)(i)(iv) Recovery or a mix of €5,000
+(b)(i)(iv) below
+[S.L.549.77 POLLUTION PREVENTION AND CONTROL) 43
+Category of activity as per Schedule Fee for new permit
+1 5.3 (b)(i)(iv) Recovery or a mix of €5,000
 recov ery and disposal of no n-hazardous waste involving treatment in shredders of metal waste, including waste electrical and electronic equipment and end-of-life vehicles and their components
 €20,000 for every 500,000 m3 5.4 Landfills capacity or part thereof 5.5 Temporary storage of hazardous €10,000
-waste [S.L.549.77 28 POLLUTION PREVENTION AND CONTROL)
-Category of activity as per Schedule Fee for new permit
-1 5.6 Underground storage of hazardous €10,000
-waste 6. Other activities, excluding intensive €15,000 rearing of poultry or pigs (6.6 below) 6.6 Intensive rearing of poultry or pigs €230
+waste 5.6 Underground storage of hazardous €10,000
+waste 6. Other activities €15,000 6.6 Deleted by Legal Notice 332 of 2026.
+- Amended by: L.N. 332 of 2026.
