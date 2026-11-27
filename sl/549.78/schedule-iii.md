@@ -10,7 +10,7 @@ Rated Thermal Input (PTh) Emission Limit Value (ELV)
 Note:
 850 mg SO2.Nm-3 for combustion plants which were granted a permit prior to the 27 (1) November 2002 or the operators of which had submitted a complete application for a permit before that date, provided that the plant was put into operation no later than 27 November 2003, and which do not operate more than 1500 operating hours per year as a rolling average over a 5 year period, if their rated thermal input ≤ 300 MWTh.
 400 mg SO2.Nm-3 for combustion plants which were granted a permit prior to the 27 (2) November 2002 or the operators of which had submitted a complete application for a permit before that date, provided that the plant was put into operation no later than 27 November 2003, and which do not operate more than 1500 operating hours per year as a rolling average over a 5 year period, if their rated thermal input > 300 MWTh.
-[S.L.549.78 (LARGE COMBUSTION PLANTS) 15
+[S.L.549.78 16 (LARGE COMBUSTION PLANTS)
 B. Emission limit values for NOX measured as NO2.
 Rated Thermal Input (PTh) Emission Limit Value (ELV)
 450 mg NO2.Nm-3 (1) (2) 50MWTh ≤ PTh ≤ 100 MWTh
@@ -27,5 +27,4 @@ Rated Thermal Input (PTh) Emission Limit Values
 Note:
 The emission limit value of 50 mg dust.Nm-3 for the firing of distillation and (1) conversion residues from the refining of crude oil for own consumption in combustion plants which were granted a permit before 27 November 2002 or the operator of which had submitted a complete application for a permit before that date provide that the plant was put into operation no later than 27 November 2003.
 D. Emission limit values for CO. For all plants 100 mg CO.Nm-3
-[S.L.549.78 16 (LARGE COMBUSTION PLANTS)
-- Amended by: L.N. 47 of 2017.
+[S.L.549.78 (LARGE COMBUSTION PLANTS) 17

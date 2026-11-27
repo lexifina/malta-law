@@ -19,7 +19,7 @@ m
 d = 1
 Where:
 WGFm is the monthly waste gas flow rate in Nm3
-[S.L.549.78 (LARGE COMBUSTION PLANTS) 25
 [P]m avg is the monthly average concentration of the pollutant in mg.Nm-3.
 and the
 11 Total annual operating hours of the combustion plant (hours).
+[S.L.549.78 26 (LARGE COMBUSTION PLANTS)
