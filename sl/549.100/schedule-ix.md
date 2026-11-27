@@ -6,8 +6,8 @@
 ## 2,0
 ## 50
 ## 0,014 0,0085
-## ≤ 0,45 (Class 1), 0,45 (Class 2), 0,6 (Class 3), 0,9 (Class 4), 1,5 (Class 5)
-## not applicable
+## (6)
+## (6a)
 ## (7)
 ## (8)
 ## (9)
@@ -31,6 +31,7 @@
 ## (25)
 ## (26)
 ## (27)
+## not applicable
 ## 0,027 5
 ## 0,017 See footnote 11
 ## 0,017 See footnote 11 8,2 x 10-4 See footnote 11
@@ -52,9 +53,9 @@
 ## 0,034
 ## (4)
 ## (5)
-## (6)
 # schedule-ix
-EMISSION LIMIT VALUES AND ENVIRONMENTAL QUALITY STANDARDS
+EMISSION LIMIT VALUES AND ENVIRONMENTAL
+QUALITY STANDARDS
 The 'limit values' established under the regulations following the Pollution caused by Certain Dangerous Substances discharged into the Aquatic Environment Regulations (S.L. 549.10) shall be considered emission limit values for the purposes of these regulations. They are established in the following regulations:
 (i) the Limit Values and Quality Objectives for Mercury Discharges by Sectors Other than the Chlor-Alkali Electrolysis Industry Regulations (S.L. 549.13);
 (ii) the Limit Values and Quality Objectives for Cadmium Discharges
@@ -101,7 +102,7 @@ adopted by 22 December 2014, the deadline of 22 December 2015 referred to in poi
 1. Adjacent to the points of discharge, the competent authority may designate mixing zones where the concentrations of one or more substances listed in Part A of Table 1 may exceed the relevant EQS within such mixing zones and provided they do not affect the compliance of the rest of the body of surface water with those standards.
 2. If mixing zones are designated, the water catchment management plans as required by regulation 13, shall include a description of:
 (a) the approaches and methodologies applied to define such zones; and
-(b) measures taken with a view to reducing the extent of the mixing zones in the future, such as those pursuant to sub-regulation (3k) of regulation 12 of these regulations or by reviewing permits referred to in the Industrial Emissions (Framework) Regulations (S.L. 549.76) or prior regulations referred to in regulation 12(3)(g) of these regulations.
+(b) measures taken with a view to reducing the extent of the mixing zones in the future, such as those pursuant to sub-regulation (3k) of regulation 12 of these regulations or by reviewing permits referred to in the Industrial Emissions and Livestock Rearing Emissions (Framework) Regulations (S.L. 549.76) or prior regulations referred to in regulation 12(3)(g) of these regulations.
 3. The competent authority shall ensure that the extent of any designated mixing zone is:
 (a) restricted to the proximity of the point of discharge;
 (b) proportionate, having regard to the concentrations of pollutants at the point of discharge and to the conditions on emissions of pollutants contained in the prior regulations, such as authorizations and/or permits, referred to in regulation 12(3)(g) and any other relevant national law, in accordance with the application of best available techniques and regulation 11, in particular after those prior regulations are reviewed.
