@@ -94,3 +94,4 @@ transport/storage of mercury,
 - the identification numbers of the containers,
 - any specific comments.
 Certificates shall be issued by the producer of the waste or, in default, by the person responsible for its management.
+- Amended by: L.N.150 of 2013; L.N. 147 of 2021.
