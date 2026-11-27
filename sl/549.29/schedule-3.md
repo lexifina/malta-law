@@ -1,9 +1,9 @@
 ## SCHEDULE 3
 ## * Or through other suitable methods.
-## (1) tumulus, buried, etc. This has to be specified in the permit. (2) For leachates, conductivity must always be measured at least once a year. (3) composition of the waste deposited; they must be laid down in the permit document and reflect the leaching characteristics of the waste.
-## (4) these measurements are not required.
-## (5)
-## (1) composition of waste, methods of depositing, time and duration of depositing, calculation of the remaining capacity still available at the landfill.
+## (1) The frequency of sampling could be adapted on the basis of the morphology of the landfill waste in tumulus, buried, etc. This has to be specified in the permit. (2) If the evaluation of data indicates that longer intervals are equally effective, they may be adapted. For leachates, conductivity must always be measured at least once a year. (3) The parameters to be measured and the substances to be analysed vary according to the composition of the waste deposited; they must be laid down in the permit document and reflect the leaching characteristics of the waste.
+## (4) On the basis of the characteristics of the landfill site, the competent authority may determine that these measurements are not required.
+## (5) These measurements are related mainly to the content of organic material in the waste.
+## (1) Data for the status plan of the concerned landfill: surface occupied by waste, volume and composition of waste, methods of depositing, time and duration of depositing, calculation of the remaining capacity still available at the landfill.
 # schedule-3
 CONTROL AND MONITORING PROCEDURES IN OPERATION
 AND AFTER-CARE PHASES
