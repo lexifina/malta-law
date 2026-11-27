@@ -13,7 +13,7 @@
 # first-schedule
 (Article 3(2)(a))
 Social Enterprise Company
-1. A social enterprise company shall be a private liability company including a single member company, registered under the Companies Act. Article 213 of the Companies Act shall not apply to a social enterprise company for the purposes of this Act.
+1. A social enterprise company shall be a private company including a single member company, registered under the Companies Act. Article 213 of the Companies Act shall not apply to a social enterprise company for the purposes of this Act.
 2. The provisions of Part V - Limited Liability Company -of the Companies Act shall apply to the social enterprise company subject to the following modifications:
 (a) the statute of a social enterprise company shall
 state that it is a social enterprise organisation taking the legal form of a company in terms of this Act;
@@ -32,6 +32,7 @@ Provided further that insofar as division is concerned under this Schedule it is
 8. Article 402 of the Companies Act shall apply to the shareholders of social enterprise companies in a manner which is inconsistent and that does not breach this Act.
 9. (1) The provisions of this Act and particularly article 19 and the Fourth Schedule regarding annual returns shall apply in addition to Chapter X - Accounts, Audit and Annual Return -found in Title I of Part V of the Companies Act and all other relevant provisions of the Companies Act relating to accounts and auditing shall apply.
 (2) A social enterprise company shall not be required to prepare any additional annual accounts for the purposes of this Act and any regulations made thereunder. A copy of the annual accounts prepared in accordance with the provisions of the Companies Act shall be submitted to the Regulator who shall file such copy in the Register of Social Enterprise Organisations.
+- Amended by: XXIII.2026.14.
 - See Cap. 386.
 - See Cap. 386.
 - See Cap. 386.
