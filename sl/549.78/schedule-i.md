@@ -25,7 +25,7 @@ fuels
 Note:
 450 mg NO2.Nm-3 in the case of pulverised lignite combustion. (1) 450 mg NO2.Nm-3 in the case of combustion plants with a rated total thermal input (2) ≤ 500 MWTh if they were granted a permit prior to 27 November 2002 or the operators of which had submitted a complete application for a permit before that date, provided that the plant was put into operation no later than 27 November 2003, and which do not operate more than 1500 operating hours per year as a rolling average over a 5 year period.
 450 mg NO2.Nm-3 in the case of combustion plants with a rated total thermal input (3) > 500 MWTh if they were granted a permit before 1 July 1987 and which do not operate more than 1500 operating hours per year as a rolling average over a period of 5 years.
-[S.L.549.78 (LARGE COMBUSTION PLANTS) 13
+[S.L.549.78 14 (LARGE COMBUSTION PLANTS)
 A part of a combustion plant discharging its waste gases through one or more separate flues within a common stack and which does not operate more than 1500 operating hours per calendar year as a rolling average over a period of 5 years, may be subject to the emission limit values set out in: Notes (1) to paragraph A for SO2 and to the emission limit values in Notes (2) and (3) to paragraph B for NO2, in relation to the total rated thermal input of the entire combustion plant. In such cases emissions through each of those flues shall be monitored separately.
 C. Emission limit values for dust
 Emission Limit Values in mg dust.Nm-3 Rated Thermal Input (PTh)
@@ -35,4 +35,3 @@ fuels
 50MWTh ≤ PTh ≤ 100 MWTh 30 30 30 100MWTh < PTh ≤ 300MWTh 25 20 20
 PTh > 300MWTh 20 20 20
 D. Emission limit values for CO. For all plants 150 mg CO.Nm-3.
-- Amended by: L.N. 47 of 2017.

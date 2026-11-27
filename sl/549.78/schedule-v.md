@@ -3,8 +3,9 @@
 EMISSION LIMIT VALUES FOR GASEOUS FUELS
 Emission limit values expressed in mg.Nm-3 and shall be calculated at a temperature 273.15 K, a pressure of 101.3 kPa and at an oxygen content of 3% (for combustion plants other than gas turbines and gas engines) and an oxygen content of 15% for gas engines, to be applied by combustion plants pursuant to regulation 5.
 The emission limit values set out in this schedule apply to the emissions of each common stack in relation to the total rated thermal input of the entire combustion plant.
-Where emission limit values in this schedule may be applied for a part of a combustion plant with a limited number of operating hours, those limit values shall apply to the emissions of that part of the plant, but shall be set in relation to the total rated thermal input of the entire combustion plant.
-[S.L.549.78 (LARGE COMBUSTION PLANTS) 17
+Where emission limit values in this schedule may be applied for a part of a combustion plant with a limited number of operating hours, those limit values shall apply to the emissions of that part of the plant, but shall be set in relation to the total
+[S.L.549.78 18 (LARGE COMBUSTION PLANTS)
+rated thermal input of the entire combustion plant.
 A. Emission Limit values for SO2.
 Type of Fuel Emission Limit Value (ELV)
 35 mg SO2.Nm-3 Gaseous fuels in general 5 mg SO2.Nm-3 Liquefied gas 400 mg SO2.Nm-3 (1) Low calorific gases from coke oven
@@ -28,5 +29,4 @@ Emission Limit Value (ELV) 100 mg CO.Nm-3 Gas fired plants excluding gas turbine
 gas engines
 The limit values in section D of this schedule do not apply to combustion plants firing blast furnace gas, coke oven gas or low calorific gases from gasification of refinery residues and to combustion plants firing any other gas.
 The emission limit values in this schedule do not apply to gas engines that operate less than 500 operating hours per year. The operator of such plants shall record the used operating hours.
-[S.L.549.78 18 (LARGE COMBUSTION PLANTS)
-- Amended by: L.N. 47 of 2017.
+[S.L.549.78 (LARGE COMBUSTION PLANTS) 19

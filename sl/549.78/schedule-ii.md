@@ -13,7 +13,8 @@ fuels
 150 (2) 150 (3) PTh > 300MWTh 150
 Note:
 250 mg SO2.Nm-3 in the case of fluidized bed combustion. (1) 200 mg SO2.Nm-3 in the case of circulating or pressurized fluidized bed (2) combustion.
-200 mg SO2.Nm-3 in the case of fluidized bed combustion. (3) [S.L.549.78 14 (LARGE COMBUSTION PLANTS)
+200 mg SO2.Nm-3 in the case of fluidized bed combustion. (3)
+[S.L.549.78 (LARGE COMBUSTION PLANTS) 15
 B. Emission Limit values for NOX measured as NO2.
 Emission Limit Values in mg NO2.Nm-3 Rated Thermal Input (PTh)
 Coal, Lignite Biomass Peat

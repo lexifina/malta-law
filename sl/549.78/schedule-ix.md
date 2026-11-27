@@ -18,7 +18,7 @@ c. gas turbines for mechanical drives.
 1.42η mg NO2.Nm-3 (where η is the gas turbine efficiency expressed as a (2) percentage and at ISO base load conditions) for single gas turbines not falling into any of the above categories mentioned under note (1), but having an efficiency greater than 35% (determined at ISO base load conditions).
 150 mg NO2.Nm-3 for gas turbines (including CCGT) which were granted a permit (3) before 27 November 2002 or the operators of which submitted a complete application for a permit before the date, provided that the plant was put into operation no later than 27 November 2003 and which do not operate more than 1500 hours per year as a rolling average over a period of 5 years.
 200 mg NO2.Nm-3 for gas turbines (including CCGT) which were granted a permit (4) before 27 November 2002 or the operators of which submitted a complete application for a permit before the date, provided that the plant was put into operation no later than 27 November 2003 and which do not operate more than 1500 hours per year as a rolling average over a period of 5 years.
-[S.L.549.78 (LARGE COMBUSTION PLANTS) 21
+[S.L.549.78 22 (LARGE COMBUSTION PLANTS)
 A part of a combustion plant discharging its waste gases through one or more separate flues within a common stack and which does not operate more than 1500 operating hours per calendar year as a rolling average over a period of 5 years, may be subject to the emission limit values set out in Notes (3) and (4) to paragraph B in relation to the total rated thermal input of the entire combustion plant. In such cases emissions through each of those flues shall be monitored separately.
 B. Emission limit values for CO.
 Fuels Emission Limit Value (ELV)
@@ -28,4 +28,3 @@ turbines firing light and middle distillates)
 more than 20% (by volume) of inerts and other constituents)
 The limit values in part B of this schedule do not apply to gas turbines firing gaseous fuel unless the fuel is natural gas.
 Gas turbines for emergency use that operate less than 500 operating hours per year are not covered by the emission limit values set out in this schedule. The operation of such plants shall record the used operating hours.
-- Amended by: L.N. 47 of 2017.

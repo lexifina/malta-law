@@ -13,4 +13,3 @@ C. Emission Limit values for dust.
 Rated Thermal Input (PTh) Emission Limit Value (ELV)
 20 mg dust.Nm-3 50MWTh ≤ PTh ≤ 300 MWTh 10 mg dust.Nm-3 PTh > 300MWTh
 D. Emission Limit value for CO. For all plants 100 mg CO.Nm-3.
-- Amended by: L.N. 47 of 2017.

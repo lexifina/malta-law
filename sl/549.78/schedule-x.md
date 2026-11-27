@@ -13,6 +13,6 @@ B. Emission limit values for CO.
 Fuels Emission Limit Value (ELV)
 100 mg CO.Nm-3 Gaseous Fuels including (CCGT) 100 mg CO.Nm-3 Liquid fuels (emission limit value applies to
 gas turbines firing light and middle distillates)
-[S.L.549.78 22 (LARGE COMBUSTION PLANTS)
+[S.L.549.78 (LARGE COMBUSTION PLANTS) 23
 Gas turbines for emergency use that operate less than 500 operating hours per year are not covered by the emission limit values set out in this schedule. The operation of such plants shall record the used operating hours.
 - Amended by: L.N. 47 of 2017.

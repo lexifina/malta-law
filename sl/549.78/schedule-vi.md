@@ -16,5 +16,4 @@ can be used elsewhere
 D. Emission Limit values for CO.
 Emission Limit Value (ELV) 100 mg CO.Nm-3 Gas fired plants excluding gas turbines 100 mg CO.Nm-3 Gas engines
 The emission limit values in this schedule do not apply to gas engines for emergency use that operate less than 500 operating hours per year. The operator of such plants shall record the used operating hours.
-[S.L.549.78 (LARGE COMBUSTION PLANTS) 19
-- Amended by: L.N. 47 of 2017.
+[S.L.549.78 20 (LARGE COMBUSTION PLANTS)
