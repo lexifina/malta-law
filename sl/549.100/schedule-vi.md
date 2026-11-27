@@ -14,7 +14,7 @@ Urban Waste Water Treatment Regulations (S.L. 549.22);
 the Plant Protection Products Directive (91/414/EEC);
 the Protection of Waters Against Pollution caused by Nitrates from Agricultural Sources Regulations (S.L. 549.25);
 the Flora, Fauna and Natural Habitats Protection Regulations (S.L. 549.44);
-the Industrial Emissions (Framework) Regulations (S.L. 549.76);
+the Industrial Emissions and Livestock Rearing Emissions (Framework) Regulations (S.L. 549.76);
 the Industrial Emissions (Integrated Pollution Prevention and Control Recast) Directive (96/61/EC)).
 PART B
 The following is a non-exclusive list of supplementary measures which the competent authority within each water catchment district may choose to adopt as part of the programme of measures required under regulation 11(4):
