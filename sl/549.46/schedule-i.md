@@ -1,4 +1,10 @@
 ## SCHEDULE I
+## *
+## †
+## ‡
+## 4
+## 5
+## .
 # schedule-i
 (Regulation 10)
 Projects which require an Environmental
@@ -172,4 +178,4 @@ adverse effects on the environment.
 Projects in Category I, 13.0.2.2 undertaken exclusively or mainly for the development and testing of new methods or products and not used for more than two years.
 .
 .
-- Amended by: L.N. 455 of 2020.
+- Amended by: ; L.N. 455 of 2020.
