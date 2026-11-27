@@ -3,7 +3,7 @@
 MONITORING OF EMISSIONS
 1. Measurement techniques
 1.1. Measurements for the determination of concentrations of air and water polluting substances shall be carried out representatively.
-1.2. Sampling and analysis of all polluting substances including dioxins and furans as well as the quality assurance of automated measuring systems and the reference measurement methods to calibrate them shall be carried out according to CEN-standards. If CEN standards are not available, ISO, national or other international standards which ensure the provision of data of an equivalent scientific quality shall apply. Automated measuring systems shall be subject to control by means of parallel measurements with the reference methods at least once per year.
+1.2. Sampling and analysis of all polluting substances including dioxins and furans as well as the quality assurance of automated measuring systems and the reference measurement methods to calibrate them shall be carried out according to CEN-standards. If CEN standards are not available, ISO, national or other international standards which ensure the provision of data of an equivalent scientific quality shall apply. This applies also to the quality assurance system of the laboratory performing the sampling and analysis. Automated measuring systems shall be subject to control by means of parallel measurements with the reference methods at least once per year.
 1.3. At the daily emission limit value level, the values of the 95% confidence intervals of a single measured result shall not exceed the following percentages of the emission limit values:
 Carbon monoxide: 10% Sulphur dioxide: 20% Nitrogen dioxide: 20% Total dust: 30% Total organic carbon: 30% Hydrogen chloride: 40% Hydrogen fluoride: 40%
 Periodic measurements of the emissions into air and water shall be carried out in accordance with points 1.1 and 1.2.
@@ -36,3 +36,4 @@ to its input into the collective waste water treatment plant;
 (b) on the other waste water stream or streams prior to its or their input into the collective waste water treatment plant;
 (c) at the point of final waste water discharge, after the treatment, from the
 waste incineration plant or waste co-incineration plant.
+- Amended by: L.N. 328 of 2026.
