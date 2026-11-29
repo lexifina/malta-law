@@ -1,15 +1,15 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-11-28",
+ "as_of": "2026-11-29",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
- "checked_against_official_source": "2026-11-28",
+ "checked_against_official_source": "2026-11-29",
  "totals": {
-  "acts": 5058,
+  "acts": 5061,
   "by_status": {
    "current": 719,
    "pending-change": 4,
    "stale": 0,
-   "unverified": 4335,
+   "unverified": 4338,
    "source-unavailable": 0
   }
  },
@@ -18,15 +18,15 @@
    "source": "legislation-mt",
    "name": "legislation.mt: Laws of Malta (Chapters and subsidiary legislation)",
    "state": "available",
-   "last_successful_check": "2026-11-28",
-   "last_successful_contact": "2026-11-28"
+   "last_successful_check": "2026-11-29",
+   "last_successful_contact": "2026-11-29"
   },
   {
    "source": "gazette",
    "name": "Government Gazette: Acts and Legal Notices (as listed on legislation.mt)",
    "state": "available",
-   "last_successful_check": "2026-11-28",
-   "last_successful_contact": "2026-11-28"
+   "last_successful_check": "2026-11-29",
+   "last_successful_contact": "2026-11-29"
   }
  ]
 }
