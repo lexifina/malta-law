@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T05:25:42Z",
+ "generated": "2026-11-29T05:27:54Z",
  "latest": {
   "gazette|malta/national/acts": {
    "attempt": 1,
@@ -19,34 +19,51 @@
     "newest_at_source": "L.N. 337 of 2026",
     "newest_in_repo": "L.N. 309 of 2026",
     "pending": null,
-    "repo": 4,
-    "source_in_scope": 35
+    "repo": 1,
+    "source_in_scope": 31
    },
-   "check_id": "mt-gazette-20261128T052511Z",
+   "check_id": "mt-gazette-20261129T052700Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-11-28T05:25:41Z",
+   "finished": "2026-11-29T05:27:53Z",
    "flags": [],
-   "gap": 31,
-   "note": "Acts and Legal Notices published from 2026-11-03 (the newest version held here) on: 35, of which 4 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,043 Acts and 14,364 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 12 Acts and Legal Notices, 0 laws",
-   "outcome": "no-change",
+   "gap": 30,
+   "note": "Acts and Legal Notices published from 2026-11-17 (the newest version held here) on: 31, of which 1 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,044 Acts and 14,375 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 15 Acts and Legal Notices, 0 laws",
+   "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 15,
+   "requests": 18,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
-    "changed": [],
+    "added": [
+     "Act XXIII of 2026",
+     "L.N. 327 of 2026",
+     "L.N. 328 of 2026",
+     "L.N. 329 of 2026",
+     "L.N. 330 of 2026",
+     "L.N. 331 of 2026",
+     "L.N. 332 of 2026",
+     "L.N. 333 of 2026",
+     "L.N. 334 of 2026",
+     "L.N. 335 of 2026",
+     "L.N. 336 of 2026",
+     "L.N. 337 of 2026"
+    ],
+    "changed": [
+     "L.N. 308 of 2026",
+     "L.N. 309 of 2026",
+     "L.N. 310 of 2026"
+    ],
     "removed": []
    },
    "snapshot": "2026-11-27",
    "source": "gazette",
-   "started": "2026-11-28T05:25:11Z",
+   "started": "2026-11-29T05:27:00Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -60,12 +77,12 @@
    "verify": {
     "cycle_days": 1,
     "examples": [],
-    "files_checked": 13,
-    "laws_named": 2,
+    "files_checked": 9,
+    "laws_named": 1,
     "method": "every law named by an Act or Legal Notice of the window that this repository holds (credited by a commit, or every law it names holds a version from its day on), each check: legislation.mt's ELI PDF of the version held (/eli/<law>/<YYYYMMDD>/eng/pdf), read with the builder (parse_pdf.py, build.version_files, PyMuPDF 2.0), against the law's folder at the tip, file for file, spacing aside (the builder's rule); differences are corrected by legislation-mt's next update()",
     "ok": true,
     "unread": 0,
-    "versions_checked": 2,
+    "versions_checked": 1,
     "versions_differ": 0
    }
   },
@@ -76,73 +93,116 @@
     "match_new": 0,
     "match_old": 0,
     "method": "the Acts and Legal Notices as published: legislation.mt's PDF of each (/eli/<act|ln>/<year>/<number>/eng/pdf, eli:legal_value official: the Government Gazette's text; check, update and verify read the consolidated laws): changes this check published, then a seeded sample of the repository's amendment commits since 2024; every run of words a change put in a file (letters and digits; the consolidation's margin history and cross references not counted) found in the amending law as published; a new law's every unit found in the Legal Notice or Act that made it",
-    "rows": [],
-    "sampled": 0,
-    "unread": 0
+    "rows": [
+     {
+      "commit": "S.L. 378.22: Repair of Goods Regulations as consolidated on 2026-11-10",
+      "id": "S.L. 378.22",
+      "published": true,
+      "verdict": "unread",
+      "why": "no Act or Legal Notice named for it"
+     },
+     {
+      "commit": "S.L. 639.15: Maltese Honey Bee Conservation Zone Regulations as consolidated on 2026-11-13",
+      "id": "S.L. 639.15",
+      "published": true,
+      "verdict": "unread",
+      "why": "no Act or Legal Notice named for it"
+     },
+     {
+      "commit": "S.L. 164.8: Use of Automatic Number Plate Recognition System Regulations Not yet in force as consolidated on 2026-11-17",
+      "id": "S.L. 164.8",
+      "published": true,
+      "verdict": "unread",
+      "why": "no Act or Legal Notice named for it"
+     }
+    ],
+    "sampled": 3,
+    "unread": 3
    },
    "census": {
     "checked": 723,
-    "current": 5054,
+    "current": 5057,
     "gone": 0,
-    "held": 5058,
-    "newest_at_source": "S.L. 452.169, entry of 2026-11-26",
+    "held": 5061,
+    "newest_at_source": "S.L. 639.15, entry of 2026-11-27",
     "newest_in_repo": "S.L. 586.9, version of 2026-11-03",
     "out_of_scope": 192,
     "pending": 4,
-    "repo": 5058,
-    "source_in_scope": 5089
+    "repo": 5061,
+    "source_in_scope": 5092
    },
-   "check_id": "mt-legislation-mt-20261128T050522Z",
-   "commits": null,
+   "check_id": "mt-legislation-mt-20261129T050756Z",
+   "commits": {
+    "count": 4,
+    "from": "aa1cbc6c79036b48bf68e05415428750bfefbf5c",
+    "to": "6edb076f3dd45f122b6614c2bf70c36fc1555437"
+   },
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-11-28T05:25:11Z",
-   "flags": [],
+   "finished": "2026-11-29T05:27:00Z",
+   "flags": [
+    {
+     "detail": "1 of 723 texts differ from the source",
+     "flag": "verify-differ"
+    }
+   ],
    "gap": 39,
-   "note": "5092 Chapters and pieces of subsidiary legislation in the ELI sitemap; pages read this check: 4; a held law whose entry has not changed since 2026-11-03 (the newest version held: the repository read every law after it) counts as current without reading its page; also in the sitemap, not counted as gaps: 14,365 Legal Notices, 2,043 Acts, 190 local council by-laws (eli/lcbl), eli/slra: 1 (Acts and Legal Notices: the gazette source; by-laws and the other entries are not Chapters or subsidiary legislation, and eli/slra shows no law)",
+   "note": "5095 Chapters and pieces of subsidiary legislation in the ELI sitemap; pages read this check: 4; a held law whose entry has not changed since 2026-11-03 (the newest version held: the repository read every law after it) counts as current without reading its page; also in the sitemap, not counted as gaps: 14,376 Legal Notices, 2,044 Acts, 190 local council by-laws (eli/lcbl), eli/slra: 1 (Acts and Legal Notices: the gazette source; by-laws and the other entries are not Chapters or subsidiary legislation, and eli/slra shows no law)",
    "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "S.L. 164.8",
+     "S.L. 378.22",
+     "S.L. 639.15"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 728,
+   "requests": 731,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "S.L. 378.22",
+     "S.L. 639.15",
+     "S.L. 164.8"
+    ],
     "changed": [
-     "Cap. 345",
-     "S.L. 452.165",
-     "S.L. 452.166",
-     "S.L. 452.169"
+     "Cap. 16"
     ],
     "removed": []
    },
-   "snapshot": "2026-11-26",
+   "snapshot": "2026-11-27",
    "source": "legislation-mt",
-   "started": "2026-11-28T05:05:22Z",
+   "started": "2026-11-29T05:07:56Z",
    "unexplained": 0,
    "update": {
-    "added": 0,
+    "added": 3,
     "changed": 0,
-    "commits": 0,
+    "commits": 4,
     "corrections": 0,
+    "documentation": {
+     "added": 3,
+     "out_of_force": 0,
+     "updated": 0
+    },
     "kept": 0,
     "no_new_version": 0,
-    "read": 0
+    "read": 3
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [],
-    "files_checked": 8643,
-    "laws_held": 5058,
+    "examples": [
+     "S.L. 452.169: differs (version of 2026-06-30: 1 file(s) differ, e.g. 1.md; legislation.mt's PDF of it is not one this repository was built from)"
+    ],
+    "files_checked": 6467,
+    "laws_held": 5061,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's version held (laws.csv's newest, or the newest readable one) read from legislation.mt's ELI PDF (/eli/<law>/<YYYYMMDD>/eng/pdf, the file /getpdf/<snapshot> serves), parsed by the builder (parse_pdf.py with PyMuPDF 2.0, as the build; a PDF already read is not parsed again) and rendered (build.version_files) against the law's folder at the tip, file for file, spacing aside (the builder's rule: typesetting alone is never a change)",
-    "ok": true,
+    "ok": false,
     "swept": 723,
     "unread": 0,
     "versions_checked": 723,
-    "versions_differ": 0
+    "versions_differ": 1
    }
   }
  },
