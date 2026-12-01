@@ -1,4 +1,4 @@
 SUBSIDIARY LEGISLATION 123.160
 RESIDENCE PROGRAMME RULES
 1st July, 2013*
-LEGAL NOTICE 270 of 2014, as amended by Legal Notice 69 of 2020.
+LEGAL NOTICE 270 of 2014, as amended by Legal Notices 69 of 2020 and 341 of 2026.
