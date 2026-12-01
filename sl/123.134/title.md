@@ -1,4 +1,4 @@
 SUBSIDIARY LEGISLATION 123.134
 MALTA RETIREMENT PROGRAMME RULES
 28th September, 2012
-LEGAL NOTICE 317 of 2012, as amended by Legal Notices 269 of 2014 and 69 of 2020.
+LEGAL NOTICE 317 of 2012, as amended by Legal Notices 269 of 2014, 69 of 2020 and 342 of 2026.
