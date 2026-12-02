@@ -8,14 +8,14 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### legislation.mt: Laws of Malta (Chapters and subsidiary legislation) · `malta/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 05:26 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-02 05:26 UTC**.
 - Acts held here: 5 061; current at the source: 5 057; changed at the source since the version held here: 4; no longer at the source: 0.
 - Compared with the source in this read: 722 of the 5 061 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 39 (a step failed: 35, the source has not published its text yet: 3, outside this repository's scope: 1); with no reason: 0.
 
 ### Government Gazette: Acts and Legal Notices (as listed on legislation.mt) · `malta/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 05:26 UTC**.
-- Not published: 30 (the source has not published its text yet: 30); with no reason: 0.
+- The official source last read and every act held here checked against it: **2026-12-02 05:26 UTC**.
+- Not published: 37 (the source has not published its text yet: 37); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
