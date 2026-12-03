@@ -8,14 +8,14 @@ Kif global-law ikejjel kemm hu aġġornat kull pajjiż: [global-law FRESHNESS.md
 
 ### legislation.mt: Liġijiet ta’ Malta (Kapitli u leġiżlazzjoni sussidjarja) · `malta/national/acts`
 
-- L-aħħar darba li nqara s-sors uffiċjali u kull liġi miżmuma hawn ġiet imqabbla miegħu: **2026-12-02 05:26 UTC**.
+- L-aħħar darba li nqara s-sors uffiċjali u kull liġi miżmuma hawn ġiet imqabbla miegħu: **2026-12-03 05:25 UTC**.
 - Liġijiet miżmuma hawn: 5 061; aġġornati mas-sors: 5 057; mibdula fis-sors wara l-verżjoni miżmuma hawn: 4; m’għadhomx fis-sors: 0.
-- Imqabbla mas-sors f’dan il-qari: 722 mill-5 061 liġi miżmuma hawn; l-oħrajn jerġgħu jinqraw bid-dawr u jgħoddu bħala aġġornati sa dakinhar.
+- Imqabbla mas-sors f’dan il-qari: 723 mill-5 061 liġi miżmuma hawn; l-oħrajn jerġgħu jinqraw bid-dawr u jgħoddu bħala aġġornati sa dakinhar.
 - Mhux ippubblikati: 39 (pass falla: 35, is-sors għadu ma ppubblikax it-test tiegħu: 3, barra mill-ambitu ta’ dan ir-repożitorju: 1); mingħajr raġuni: 0.
 
 ### Gazzetta tal-Gvern: Atti u Avviżi Legali (kif elenkati fuq legislation.mt) · `malta/national/acts`
 
-- L-aħħar darba li nqara s-sors uffiċjali u kull liġi miżmuma hawn ġiet imqabbla miegħu: **2026-12-02 05:26 UTC**.
+- L-aħħar darba li nqara s-sors uffiċjali u kull liġi miżmuma hawn ġiet imqabbla miegħu: **2026-12-03 05:26 UTC**.
 - Mhux ippubblikati: 37 (is-sors għadu ma ppubblikax it-test tiegħu: 37); mingħajr raġuni: 0.
 
 Fid-dettall: [monitoring/](monitoring/README.md). Għall-programmi: [data/checks/latest.json](data/checks/latest.json).
