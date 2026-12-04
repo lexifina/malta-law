@@ -10,15 +10,12 @@ elements of each individual floor are capable of
 sustaining the additional loads when checked in
 accordance with established codes of practice;
 (b) a description of any additional reinforcement work that may be necessary in each floor.
-3. Checks showing that the foundations of the building are capable of sustaining any additional loads placed over the existing storeys. These should include:
-(a) an estimate of the existing and proposed loads at foundation level;
+3. Checks showing that the foundations of the building are capable of sustaining any additional loads placed over the existing storeys. These should include: [S.L. 623.06 32 THIRD PARTY PROPERTY
+(a) an estimate of the existing and proposed loads at
+foundation level;
 (b) information about the nature of the foundations of the building, including type and dimensions;
-(c) information on the nature of the ground,
-supported by the respective ground investigation
-reports that shall be attached to the method
-statement.
-4. Identification of risks involved. If any of the information required in items 2 and 3 is not available, then the method statement shall contain a declaration by the perit responsible for the project that he/she is assuming full [S.L. 623.06 32 THIRD PARTY PROPERTY
-responsibility for the structural capacity of the building, the safety of its occupants, and the safety of operatives working on its construction, notwithstanding the missing information that precludes the necessary checks from being made.
+(c) information on the nature of the ground, supported by the respective ground investigation reports that shall be attached to the method statement.
+4. Identification of risks involved. If any of the information required in items 2 and 3 is not available, then the method statement shall contain a declaration by the perit responsible for the project that he/she is assuming full responsibility for the structural capacity of the building, the safety of its occupants, and the safety of operatives working on its construction, notwithstanding the missing information that precludes the necessary checks from being made.
 5. Proposed methodology, supported by any other documentation as may be required, which should specify:
 (a) the risks involved after taking account of the structural condition of the construction itself and
 contiguous structures;
@@ -31,9 +28,9 @@ allowed to be used;
 course of works;
 (g) if applicable, the type of crane to be used, the location where this is to be set-up, the methodology for setting up the crane, the relevant ground conditions below the crane, and other information relating to the crane that may be relevant, supported by certification by a warranted engineer;
 (h) the precautions and safeguards to be adopted:
+[S.L. 623.06 THIRD PARTY PROPERTY 33
 (i) against instability of the structure;
 (ii) for parts thereof being demolished;
 (iii) for any contiguous structures;
 (iv) for the safety of persons;
 6. Procedure to be adopted for the loading and carting away of the resulting debris.
-[S.L. 623.06 THIRD PARTY PROPERTY 33

@@ -7,7 +7,6 @@ In the case of demolition:
 - Perit
 - A person who is in possession of a Bachelors degree in
 Engineering
-[S.L. 623.06 THIRD PARTY PROPERTY 27
 In the case of excavation:
 - Perit
 - A person who is in possession of a Bachelors degree in
