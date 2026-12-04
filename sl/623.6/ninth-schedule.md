@@ -15,11 +15,12 @@ less than three (3) weeks from date of posting this notice)
 underlying, adjacent etc.)
 3. Request for Inspection
 - In accordance with regulation 7(1) of the
-Avoidance of Damage to Third Party Property Regulations (S.L. 623.06), the undersigned Perit in charge requires to inspect the said third party property to document its existing condition before the commencement of any construction works. This inspection is intended to safeguard the interests of all parties and to ensure compliance with the requirements of the Building and Construction Authority.
-- If the owner or occupant of the third party
-property becomes aware of this notice, they are kindly requested to contact the undersigned Perit to agree on a mutually convenient time for the inspection.
+Avoidance of Damage to Third Party Property Regulations (S.L. 623.06), the undersigned Perit in charge requires to inspect the said third party property to document its existing condition before the commencement of any construction works. [S.L. 623.06 36 THIRD PARTY PROPERTY
+This inspection is intended to safeguard the interests of all parties and to ensure compliance with the requirements of the Building and Construction Authority.
+- If the owner or occupant of the third party property
+becomes aware of this notice, they are kindly requested to contact the undersigned Perit to agree on a mutually convenient time for the inspection.
 4. Details of the Perit in charge
-- Name of Perit: [S.L. 623.06 36 THIRD PARTY PROPERTY
+- Name of Perit:
 - Warrant Number:
 - Contact Details:
 - Telephone:

@@ -15,14 +15,13 @@
 building, within this zone, describing how load is
 transmitted to the foundations.
 (c) An estimate of the load reaching foundation level, in kN/m or kN.
-(d) Identification of the type and dimensions of foundations within this zone.
-(e) An estimate of the bearing pressure at foundation
-level in kN/m2 in the case of strip footings, pad
+(d) Identification of the type and dimensions of foundations within this zone. [S.L. 623.06 34 THIRD PARTY PROPERTY
+(e) An estimate of the bearing pressure at foundation level in kN/m2 in the case of strip footings, pad
 footings and raft foundations.
 9. In the case of buildings over which additional floors are to be constructed, the report shall, in addition to items 1 to 7, include:
-(a) dimensioned sketch plan of all floors of the existing building.
-(b) Clear identification of the structural system of the [S.L. 623.06 34 THIRD PARTY PROPERTY
-building, within all floors describing how load is transmitted from floor to floor and to the foundations.
+(a) dimensioned sketch plan of all floors of the
+existing building.
+(b) Clear identification of the structural system of the building, within all floors describing how load is transmitted from floor to floor and to the foundations.
 (c) An estimate of the loads at floor level of each floor, and reaching foundation level, in kN/m or kN.
 (d) Identification of the type and dimensions of foundations of the existing building.
 (e) An estimate of the bearing pressure at foundation level in kN/m2 in the case of strip footings, pad

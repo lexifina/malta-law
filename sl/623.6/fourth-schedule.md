@@ -12,18 +12,13 @@ contiguous structures;
 (b) the sequence of works to be undertaken;
 (c) measures to safeguard the stability of the works
 being undertaken, the stability of contiguous
+[S.L. 623.06 28 THIRD PARTY PROPERTY
 structures or terrain as the case may be;
-(d) the type of machinery equipment that is allowed
-to be used;
+(d) the type of machinery equipment that is allowed to be used;
 (e) the type of machinery equipment that is not
 allowed to be used;
-(f) if applicable, the type of crane to be used, the
-location where this is to be set-up, the
-methodology for setting up the crane, information
-about ground conditions below the proposed crane
-locations, and other relevant information relating
-to the crane that may be supported by certification
-by a warranted engineer; [S.L. 623.06 28 THIRD PARTY PROPERTY
+(f) if applicable, the type of crane to be used, the location where this is to be set-up, the methodology for setting up the crane, information about ground conditions below the proposed crane locations, and other relevant information relating to the crane that may be supported by certification
+by a warranted engineer;
 (g) the precautions and safeguards to be adopted:
 (i) against instability of the structure;
 (ii) for parts thereof being demolished;
