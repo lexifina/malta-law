@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:26:02Z",
+ "generated": "2026-12-04T05:25:29Z",
  "latest": {
   "gazette|malta/national/acts": {
    "attempt": 1,
@@ -22,39 +22,31 @@
     "repo": 1,
     "source_in_scope": 38
    },
-   "check_id": "mt-gazette-20261203T052545Z",
+   "check_id": "mt-gazette-20261204T052523Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-03T05:26:01Z",
+   "finished": "2026-12-04T05:25:27Z",
    "flags": [],
    "gap": 37,
-   "note": "Acts and Legal Notices published from 2026-11-17 (the newest version held here) on: 38, of which 1 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,044 Acts and 14,382 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 7 Acts and Legal Notices, 0 laws",
-   "outcome": "changed",
+   "note": "Acts and Legal Notices published from 2026-11-17 (the newest version held here) on: 38, of which 1 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,044 Acts and 14,382 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 0 Acts and Legal Notices, 0 laws",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 10,
+   "requests": 3,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "L.N. 338 of 2026",
-     "L.N. 339 of 2026",
-     "L.N. 340 of 2026",
-     "L.N. 341 of 2026",
-     "L.N. 342 of 2026",
-     "L.N. 343 of 2026",
-     "L.N. 344 of 2026"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-01",
    "source": "gazette",
-   "started": "2026-12-03T05:25:45Z",
+   "started": "2026-12-04T05:25:23Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -100,11 +92,11 @@
     "repo": 5061,
     "source_in_scope": 5092
    },
-   "check_id": "mt-legislation-mt-20261203T050645Z",
+   "check_id": "mt-legislation-mt-20261204T050645Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-03T05:25:45Z",
+   "finished": "2026-12-04T05:25:23Z",
    "flags": [],
    "gap": 39,
    "note": "5095 Chapters and pieces of subsidiary legislation in the ELI sitemap; pages read this check: 0; a held law whose entry has not changed since 2026-11-17 (the newest version held: the repository read every law after it) counts as current without reading its page; also in the sitemap, not counted as gaps: 14,383 Legal Notices, 2,044 Acts, 190 local council by-laws (eli/lcbl), eli/slra: 1 (Acts and Legal Notices: the gazette source; by-laws and the other entries are not Chapters or subsidiary legislation, and eli/slra shows no law)",
@@ -124,7 +116,7 @@
    },
    "snapshot": "2026-11-27",
    "source": "legislation-mt",
-   "started": "2026-12-03T05:06:45Z",
+   "started": "2026-12-04T05:06:45Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -138,7 +130,7 @@
    "verify": {
     "cycle_days": 7,
     "examples": [],
-    "files_checked": 6559,
+    "files_checked": 5742,
     "laws_held": 5061,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's version held (laws.csv's newest, or the newest readable one) read from legislation.mt's ELI PDF (/eli/<law>/<YYYYMMDD>/eng/pdf, the file /getpdf/<snapshot> serves), parsed by the builder (parse_pdf.py with PyMuPDF 2.0, as the build; a PDF already read is not parsed again) and rendered (build.version_files) against the law's folder at the tip, file for file, spacing aside (the builder's rule: typesetting alone is never a change)",
     "ok": true,
