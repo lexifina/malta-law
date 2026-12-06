@@ -521,7 +521,7 @@ Cap. 616,cap,616,Guarantees to the European Investment Bank Act,InForce,,1,2020-
 Cap. 617,cap,617,Guarantees to the European Commission Act,InForce,,1,2020-07-14,2020-07-14,cap/617/
 Cap. 618,cap,618,Residual Balances Fund Act,InForce,,1,2020-08-11,2020-08-11,cap/618/
 Cap. 619,cap,619,EquestriMalta Act,PartiallyInForce,,1,2020-10-23,2020-10-23,cap/619/
-Cap. 620,cap,620,National Foreign Direct Investment Screening Office Act,InForce,,1,2020-10-11,2020-10-11,cap/620/
+Cap. 620,cap,620,National Foreign Direct Investment Screening Office Act,InForce,,2,2020-10-11,2026-11-20,cap/620/
 Cap. 621,cap,621,Proceeds of Crime Act,InForce,,4,2021-02-19,2024-02-09,cap/621/
 Cap. 622,cap,622,Periti Act Partially in force,PartiallyInForce,,2,2021-04-01,2022-12-27,cap/622/
 Cap. 623,cap,623,Building and Construction Authority Act,InForce,,6,2021-04-06,2023-05-26,cap/623/
@@ -854,7 +854,7 @@ S.L. 65.17,sl,65.17,Fees payable for the Filing of Judicial Acts Regulations,,Le
 S.L. 65.18,sl,65.18,Motor Vehicles (Driving Licences) Regulations,InForce,,4,2021-05-14,2025-12-26,sl/65.18/
 S.L. 65.19,sl,65.19,Motor Vehicles (Carriage of Goods by Road) Regulations,InForce,,4,2010-07-22,2025-02-04,sl/65.19/
 S.L. 65.21,sl,65.21,"Motor Vehicles (Weights, Dimensions and Equipment) Regulations",InForce,,2,2010-07-22,2021-10-22,sl/65.21/
-S.L. 65.22,sl,65.22,Motor Vehicles (Carriage of Dangerous Goods By Road) Regulations,InForce,,4,2010-07-22,2025-08-12,sl/65.22/
+S.L. 65.22,sl,65.22,Motor Vehicles (Carriage of Dangerous Goods By Road) Regulations,InForce,,5,2010-07-22,2026-11-20,sl/65.22/
 S.L. 65.23,sl,65.23,Transfer of Motor-Car Regulations,,,1,2010-07-22,2010-07-22,sl/65.23/
 S.L. 65.24,sl,65.24,Arrears of Motor Vehicle Licence Fees (Regularisation) Regulations,InForce,,2,2010-07-22,2025-11-07,sl/65.24/
 S.L. 65.26,sl,65.26,Low-Powered Vehicles and Pedal Cycles Regulations,,,1,2010-07-22,2010-07-22,sl/65.26/
@@ -2960,8 +2960,8 @@ S.L. 371.19,sl,371.19,"Investment Services Act and Banking Act (MiFID and MiFIR 
 S.L. 371.20,sl,371.20,Markets in Financial Instruments Regulations,InForce,,2,2018-01-30,2025-10-03,sl/371.20/
 S.L. 371.21,sl,371.21,Equity Release Financial Products Regulations,,,1,2019-08-28,2019-08-28,sl/371.21/
 S.L. 371.22,sl,371.22,Supervisory Consolidation (Credit Institutions) Regulations,InForce,,5,2021-12-24,2025-07-29,sl/371.22/
-S.L. 371.23,sl,371.23,Banking Act (Consumer Credit) Regulations,InForce,,2,2025-11-18,2026-10-06,sl/371.23/
-S.L. 371.24,sl,371.24,Consumer Credit Intermediaries (Admission) Regulations,NotInForce,,1,2026-07-03,2026-07-03,sl/371.24/
+S.L. 371.23,sl,371.23,Banking Act (Consumer Credit) Regulations,InForce,,3,2025-11-18,2026-11-20,sl/371.23/
+S.L. 371.24,sl,371.24,Consumer Credit Intermediaries (Admission) Regulations,InForce,,2,2026-07-03,2026-11-20,sl/371.24/
 S.L. 371.25,sl,371.25,Credit Institutions and Financial Institutions (Payment Accounts) Regulations,PartiallyInForce,,1,2026-10-06,2026-10-06,sl/371.25/
 S.L. 371.26,sl,371.26,Banking Act (Credit Agreements for Consumers relating to Residential Immovable Property) Regulations,InForce,,1,2026-10-06,2026-10-06,sl/371.26/
 S.L. 371.27,sl,371.27,Mortgage Credit Intermediaries (Admission) Regulations,InForce,,1,2026-10-06,2026-10-06,sl/371.27/
@@ -3010,8 +3010,8 @@ S.L. 376.6,sl,376.6,Equity Release Financial Products Regulations,,,1,2019-08-28
 S.L. 376.7,sl,376.7,European Passport Rights for Financial Institutions Regulations,,,1,2020-06-17,2020-06-17,sl/376.7/
 S.L. 376.8,sl,376.8,Credit Institutions and Financial Institutions (Payment Accounts) Regulations,NotInForce,Legal Notice 258 of 2026,4,2018-10-31,2026-10-06,sl/376.8/
 S.L. 376.9,sl,376.9,Financial Institutions Act (Consumer Credit) Regulations,InForce,,2,2025-11-18,2026-10-06,sl/376.9/
-S.L. 376.10,sl,376.10,Financial Institutions Act (Consumer Credit) Regulations,NotInForce,,1,2026-07-03,2026-07-03,sl/376.10/
-S.L. 376.11,sl,376.11,Consumer Credit Intermediaries (Admission) Regulations,NotInForce,,1,2026-07-03,2026-07-03,sl/376.11/
+S.L. 376.10,sl,376.10,Financial Institutions Act (Consumer Credit) Regulations,InForce,,2,2026-07-03,2026-11-20,sl/376.10/
+S.L. 376.11,sl,376.11,Consumer Credit Intermediaries (Admission) Regulations,InForce,,2,2026-07-03,2026-11-20,sl/376.11/
 S.L. 376.12,sl,376.12,Credit Institutions and Financial Institutions (Payment Accounts) Regulations,PartiallyInForce,,1,2026-10-06,2026-10-06,sl/376.12/
 S.L. 376.13,sl,376.13,Financial Institutions Act (Credit Agreements for Consumers relating to Residential Immovable Property) Regulations,InForce,,1,2026-10-06,2026-10-06,sl/376.13/
 S.L. 376.14,sl,376.14,Mortgage Credit Intermediaries (Admission) Regulations,InForce,,1,2026-10-06,2026-10-06,sl/376.14/
