@@ -6,19 +6,21 @@
 
 Kif global-law jimmonitorja kull pajjiż: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Din il-paġna hija l-istess għal Malta biss: kull darba li jinqara sors uffiċjali, meta, u x’ħareġ minnu (liġijiet miżjuda, mibdula u mneħħija). Il-forma li tinqara mill-magni hija [data/checks/](../data/checks/) (JSON Lines, skema `lexifina-check/1`), f’`git log` bħala commits `Kind: check`, u xahar b’xahar f’[checks/](checks/).
 
-**L-aħħar verifika:** 2026-12-07 05:27 UTC, Gazzetta tal-Gvern: Atti u Avviżi Legali (kif elenkati fuq legislation.mt): indirizzi moqrija: 7; 0 miżjuda, 0 mibdula, 0 imneħħija; l-ebda bidla; mhux ippubblikati: 25, minnhom mingħajr raġuni: 0. Twissijiet: `audit-disagrees`.
+**L-aħħar verifika:** 2026-12-08 05:28 UTC, Gazzetta tal-Gvern: Atti u Avviżi Legali (kif elenkati fuq legislation.mt): indirizzi moqrija: 6; 0 miżjuda, 0 mibdula, 0 imneħħija; l-ebda bidla; mhux ippubblikati: 25, minnhom mingħajr raġuni: 0. Twissijiet: `audit-disagrees`.
 
 ## Sorsi
 
 | Sors | Folders | Kemm-il darba | L-aħħar verifika li rnexxiet | L-aħħar riżultat | Stat |
 | --- | --- | --- | --- | --- | --- |
-| [legislation.mt: Liġijiet ta’ Malta (Kapitli u leġiżlazzjoni sussidjarja)](https://legislation.mt/Legislation) | `cap/`, `sl/`, `laws.csv` | kuljum | 2026-12-07 05:26 UTC | l-ebda bidla | taħt osservazzjoni: jitqabblu l-verżjonijiet konsolidati bl-Ingliż, għax dan ir-repożitorju għandu t-test Ingliż |
-| [Gazzetta tal-Gvern: Atti u Avviżi Legali (kif elenkati fuq legislation.mt)](https://legislation.mt/eli/eli-update-feed.atom) | `cap/`, `sl/` | kuljum | 2026-12-07 05:27 UTC | l-ebda bidla | taħt osservazzjoni: is-sit tal-Gazzetta stess (gov.mt) iwieġeb lill-qarrejja awtomatiċi bi sfida tal-browser, għalhekk l-Atti u l-Avviżi Legali tagħha jinqraw fuq legislation.mt; il-bidliet tagħhom jaslu f’dan ir-repożitorju permezz tal-verżjonijiet konsolidati ta’ legislation.mt |
+| [legislation.mt: Liġijiet ta’ Malta (Kapitli u leġiżlazzjoni sussidjarja)](https://legislation.mt/Legislation) | `cap/`, `sl/`, `laws.csv` | kuljum | 2026-12-08 05:27 UTC | l-ebda bidla | taħt osservazzjoni: jitqabblu l-verżjonijiet konsolidati bl-Ingliż, għax dan ir-repożitorju għandu t-test Ingliż |
+| [Gazzetta tal-Gvern: Atti u Avviżi Legali (kif elenkati fuq legislation.mt)](https://legislation.mt/eli/eli-update-feed.atom) | `cap/`, `sl/` | kuljum | 2026-12-08 05:28 UTC | l-ebda bidla | taħt osservazzjoni: is-sit tal-Gazzetta stess (gov.mt) iwieġeb lill-qarrejja awtomatiċi bi sfida tal-browser, għalhekk l-Atti u l-Avviżi Legali tagħha jinqraw fuq legislation.mt; il-bidliet tagħhom jaslu f’dan ir-repożitorju permezz tal-verżjonijiet konsolidati ta’ legislation.mt |
 
 ## L-aħħar 30 jum
 
 | Bdiet (UTC) | Sors | Moqrija | Miżjuda | Mibdula | Imneħħija | Mhux ippubblikati (mingħajr raġuni) | Riżultat | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:27](checks/2026-12.md#mt-gazette-20261208t052750z) | gazette | 6 | 0 | 0 | 0 | 25 (0) | l-ebda bidla `audit-disagrees` | — |
+| [2026-12-08 05:08](checks/2026-12.md#mt-legislation-mt-20261208t050813z) | legislation-mt | 727 | 0 | 0 | 0 | 39 (0) | l-ebda bidla `audit-disagrees` | — |
 | [2026-12-07 05:26](checks/2026-12.md#mt-gazette-20261207t052654z) | gazette | 7 | 0 | 0 | 0 | 25 (0) | l-ebda bidla `audit-disagrees` | — |
 | [2026-12-07 05:07](checks/2026-12.md#mt-legislation-mt-20261207t050752z) | legislation-mt | 727 | 0 | 0 | 0 | 39 (0) | l-ebda bidla `audit-disagrees` | — |
 | [2026-12-06 05:40](checks/2026-12.md#mt-gazette-20261206t054025z) | gazette | 17 | 5 | 5 | 0 | 25 (0) | instabu bidliet `audit-disagrees` | — |
