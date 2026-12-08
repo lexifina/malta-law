@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:27:17Z",
+ "generated": "2026-12-08T05:28:09Z",
  "latest": {
   "gazette|malta/national/acts": {
    "attempt": 1,
@@ -10,14 +10,6 @@
     "method": "the Acts and Legal Notices as published: legislation.mt's PDF of each (/eli/<act|ln>/<year>/<number>/eng/pdf, eli:legal_value official: the Government Gazette's text; check, update and verify read the consolidated laws): a seeded sample of the commits crediting an Act or Legal Notice of the window; every run of words a change put in a file (letters and digits; the consolidation's margin history and cross references not counted) found in the amending law as published; a new law's every unit found in the Legal Notice or Act that made it",
     "rows": [
      {
-      "commit": "L.N. 179 of 2026: S.L. 371.23",
-      "id": "",
-      "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/179/eng/pdf",
-      "sha": "c7a991440953",
-      "verdict": "match_new"
-     },
-     {
       "commit": "Act XXI of 2026: Cap. 620",
       "id": "",
       "published": false,
@@ -27,6 +19,22 @@
       "why": "10 not in the instrument as published, e.g. 10.md: part iv notification and the screening process"
      },
      {
+      "commit": "L.N. 178 of 2026: S.L. 371.24, S.L. 376.11",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/178/eng/pdf",
+      "sha": "f7097cdf4146",
+      "verdict": "match_new"
+     },
+     {
+      "commit": "L.N. 179 of 2026: S.L. 371.23",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/179/eng/pdf",
+      "sha": "c7a991440953",
+      "verdict": "match_new"
+     },
+     {
       "commit": "L.N. 326 of 2026: S.L. 65.22",
       "id": "",
       "published": false,
@@ -34,14 +42,6 @@
       "sha": "201bfbe7265b",
       "verdict": "match_neither",
       "why": "6 not in the instrument as published, e.g. fourth-schedule.md: sl6522 24 carriage of dangerous goods by road"
-     },
-     {
-      "commit": "L.N. 178 of 2026: S.L. 371.24, S.L. 376.11",
-      "id": "",
-      "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/178/eng/pdf",
-      "sha": "f7097cdf4146",
-      "verdict": "match_new"
      }
     ],
     "sampled": 4,
@@ -57,11 +57,11 @@
     "repo": 4,
     "source_in_scope": 29
    },
-   "check_id": "mt-gazette-20261207T052654Z",
+   "check_id": "mt-gazette-20261208T052750Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-07T05:27:16Z",
+   "finished": "2026-12-08T05:28:07Z",
    "flags": [
     {
      "detail": "2 of 4 read again by a second route disagree",
@@ -76,7 +76,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 7,
+   "requests": 6,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -86,7 +86,7 @@
    },
    "snapshot": "2026-12-04",
    "source": "gazette",
-   "started": "2026-12-07T05:26:54Z",
+   "started": "2026-12-08T05:27:50Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -112,19 +112,19 @@
   "legislation-mt|malta/national/acts": {
    "attempt": 1,
    "audit": {
-    "match_neither": 4,
-    "match_new": 1,
+    "match_neither": 3,
+    "match_new": 2,
     "match_old": 0,
     "method": "the Acts and Legal Notices as published: legislation.mt's PDF of each (/eli/<act|ln>/<year>/<number>/eng/pdf, eli:legal_value official: the Government Gazette's text; check, update and verify read the consolidated laws): changes this check published, then a seeded sample of the repository's amendment commits since 2024; every run of words a change put in a file (letters and digits; the consolidation's margin history and cross references not counted) found in the amending law as published; a new law's every unit found in the Legal Notice or Act that made it",
     "rows": [
      {
-      "commit": "L.N. 325 of 2026: S.L. 327.17",
+      "commit": "L.N. 320 of 2026: S.L. 327.501",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/325/eng/pdf",
-      "sha": "74e4d2dca0a9",
+      "read": "https://legislation.mt/eli/ln/2026/320/eng/pdf",
+      "sha": "3ee7663c119e",
       "verdict": "match_neither",
-      "why": "2 not in the instrument as published, e.g. 10.md: sl32717 3 under the auspices of the faculty of theology"
+      "why": "1 not in the instrument as published, e.g. 10.md: under the auspices of the faculty sl327501 for the built env"
      },
      {
       "commit": "L.N. 178 of 2026: S.L. 371.24, S.L. 376.11",
@@ -135,38 +135,37 @@
       "verdict": "match_new"
      },
      {
-      "commit": "L.N. 321 of 2026: S.L. 327.718",
+      "commit": "L.N. 311 of 2026: S.L. 327.616",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/321/eng/pdf",
-      "sha": "3063a38ec3b3",
+      "read": "https://legislation.mt/eli/ln/2026/311/eng/pdf",
+      "sha": "d7786dd113fd",
       "verdict": "match_neither",
-      "why": "2 not in the instrument as published, e.g. 1.md: byelaws1"
+      "why": "2 not in the instrument as published, e.g. 3.md: sl 327616 inclusive education ba hons 3"
      },
      {
-      "commit": "L.N. 317 of 2026: S.L. 327.698",
+      "commit": "L.N. 179 of 2026: S.L. 371.23",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/317/eng/pdf",
-      "sha": "e16f3bb8ef36",
-      "verdict": "match_neither",
-      "why": "2 not in the instrument as published, e.g. 3.md: intermediate level those with a grade b in 6th category biol"
+      "read": "https://legislation.mt/eli/ln/2026/179/eng/pdf",
+      "sha": "c7a991440953",
+      "verdict": "match_new"
      },
      {
-      "commit": "L.N. 316 of 2026: S.L. 327.269",
+      "commit": "L.N. 319 of 2026: S.L. 327.500",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/316/eng/pdf",
-      "sha": "afccc4aa8d97",
+      "read": "https://legislation.mt/eli/ln/2026/319/eng/pdf",
+      "sha": "fb94e51c0b48",
       "verdict": "match_neither",
-      "why": "3 not in the instrument as published, e.g. 14.md: bsc hons under the auspices of sl327269 the faculty of healt"
+      "why": "4 not in the instrument as published, e.g. 10.md: under the auspices of the faculty sl327500 for the built env"
      }
     ],
     "sampled": 5,
     "unread": 0
    },
    "census": {
-    "checked": 724,
+    "checked": 723,
     "current": 5062,
     "gone": 0,
     "held": 5066,
@@ -177,14 +176,14 @@
     "repo": 5066,
     "source_in_scope": 5097
    },
-   "check_id": "mt-legislation-mt-20261207T050752Z",
+   "check_id": "mt-legislation-mt-20261208T050813Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-07T05:26:54Z",
+   "finished": "2026-12-08T05:27:49Z",
    "flags": [
     {
-     "detail": "4 of 5 read again by a second route disagree",
+     "detail": "3 of 5 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
@@ -206,7 +205,7 @@
    },
    "snapshot": "2026-12-04",
    "source": "legislation-mt",
-   "started": "2026-12-07T05:07:52Z",
+   "started": "2026-12-08T05:08:13Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -219,14 +218,16 @@
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [],
-    "files_checked": 11364,
+    "examples": [
+     "Cap. 545: not read (version of 2026-04-17: no text)"
+    ],
+    "files_checked": 22632,
     "laws_held": 5066,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's version held (laws.csv's newest, or the newest readable one) read from legislation.mt's ELI PDF (/eli/<law>/<YYYYMMDD>/eng/pdf, the file /getpdf/<snapshot> serves), parsed by the builder (parse_pdf.py with PyMuPDF 2.0, as the build; a PDF already read is not parsed again) and rendered (build.version_files) against the law's folder at the tip, file for file, spacing aside (the builder's rule: typesetting alone is never a change)",
-    "ok": true,
+    "ok": false,
     "swept": 724,
-    "unread": 0,
-    "versions_checked": 724,
+    "unread": 1,
+    "versions_checked": 723,
     "versions_differ": 0
    }
   }
