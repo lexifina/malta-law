@@ -6,19 +6,21 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Malta only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-08 05:28 UTC, Government Gazette: Acts and Legal Notices (as listed on legislation.mt): 6 addresses read; 0 added, 0 changed, 0 removed; no change; 25 not published, 0 of them with no reason. Flags: `audit-disagrees`.
+**Last check:** 2026-12-09 15:26 UTC, Government Gazette: Acts and Legal Notices (as listed on legislation.mt): 6 addresses read; 0 added, 0 changed, 0 removed; no change; 25 not published, 0 of them with no reason. Flags: `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [legislation.mt: Laws of Malta (Chapters and subsidiary legislation)](https://legislation.mt/Legislation) | `cap/`, `sl/`, `laws.csv` | daily | 2026-12-08 05:27 UTC | no change | watched: the English consolidated versions are compared, as this repository holds the English text |
-| [Government Gazette: Acts and Legal Notices (as listed on legislation.mt)](https://legislation.mt/eli/eli-update-feed.atom) | `cap/`, `sl/` | daily | 2026-12-08 05:28 UTC | no change | watched: the Gazette's own site (gov.mt) answers automated readers with a browser challenge, so its Acts and Legal Notices are read on legislation.mt; their changes reach this repository through legislation.mt's consolidated versions |
+| [legislation.mt: Laws of Malta (Chapters and subsidiary legislation)](https://legislation.mt/Legislation) | `cap/`, `sl/`, `laws.csv` | daily | 2026-12-09 15:26 UTC | no change | watched: the English consolidated versions are compared, as this repository holds the English text |
+| [Government Gazette: Acts and Legal Notices (as listed on legislation.mt)](https://legislation.mt/eli/eli-update-feed.atom) | `cap/`, `sl/` | daily | 2026-12-09 15:26 UTC | no change | watched: the Gazette's own site (gov.mt) answers automated readers with a browser challenge, so its Acts and Legal Notices are read on legislation.mt; their changes reach this repository through legislation.mt's consolidated versions |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 15:26](checks/2026-12.md#mt-gazette-20261209t152623z) | gazette | 6 | 0 | 0 | 0 | 25 (0) | no change `audit-disagrees` | — |
+| [2026-12-09 15:02](checks/2026-12.md#mt-legislation-mt-20261209t150230z) | legislation-mt | 726 | 0 | 0 | 0 | 39 (0) | no change `audit-disagrees` | — |
 | [2026-12-08 05:27](checks/2026-12.md#mt-gazette-20261208t052750z) | gazette | 6 | 0 | 0 | 0 | 25 (0) | no change `audit-disagrees` | — |
 | [2026-12-08 05:08](checks/2026-12.md#mt-legislation-mt-20261208t050813z) | legislation-mt | 727 | 0 | 0 | 0 | 39 (0) | no change `audit-disagrees` | — |
 | [2026-12-07 05:26](checks/2026-12.md#mt-gazette-20261207t052654z) | gazette | 7 | 0 | 0 | 0 | 25 (0) | no change `audit-disagrees` | — |
