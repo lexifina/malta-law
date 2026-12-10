@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:26:44Z",
+ "generated": "2026-12-10T05:27:00Z",
  "latest": {
   "gazette|malta/national/acts": {
    "attempt": 1,
@@ -19,14 +19,6 @@
       "why": "6 not in the instrument as published, e.g. fourth-schedule.md: sl6522 24 carriage of dangerous goods by road"
      },
      {
-      "commit": "L.N. 179 of 2026: S.L. 371.23",
-      "id": "",
-      "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/179/eng/pdf",
-      "sha": "c7a991440953",
-      "verdict": "match_new"
-     },
-     {
       "commit": "L.N. 178 of 2026: S.L. 371.24, S.L. 376.11",
       "id": "",
       "published": false,
@@ -42,6 +34,14 @@
       "sha": "9f351497c9c1",
       "verdict": "match_neither",
       "why": "10 not in the instrument as published, e.g. 10.md: part iv notification and the screening process"
+     },
+     {
+      "commit": "L.N. 179 of 2026: S.L. 371.23",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/179/eng/pdf",
+      "sha": "c7a991440953",
+      "verdict": "match_new"
      }
     ],
     "sampled": 4,
@@ -57,11 +57,11 @@
     "repo": 4,
     "source_in_scope": 29
    },
-   "check_id": "mt-gazette-20261209T152623Z",
+   "check_id": "mt-gazette-20261210T052638Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-09T15:26:43Z",
+   "finished": "2026-12-10T05:26:58Z",
    "flags": [
     {
      "detail": "2 of 4 read again by a second route disagree",
@@ -76,7 +76,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 6,
+   "requests": 7,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -86,7 +86,7 @@
    },
    "snapshot": "2026-12-04",
    "source": "gazette",
-   "started": "2026-12-09T15:26:23Z",
+   "started": "2026-12-10T05:26:38Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -112,28 +112,19 @@
   "legislation-mt|malta/national/acts": {
    "attempt": 1,
    "audit": {
-    "match_neither": 5,
-    "match_new": 0,
+    "match_neither": 4,
+    "match_new": 1,
     "match_old": 0,
     "method": "the Acts and Legal Notices as published: legislation.mt's PDF of each (/eli/<act|ln>/<year>/<number>/eng/pdf, eli:legal_value official: the Government Gazette's text; check, update and verify read the consolidated laws): changes this check published, then a seeded sample of the repository's amendment commits since 2024; every run of words a change put in a file (letters and digits; the consolidation's margin history and cross references not counted) found in the amending law as published; a new law's every unit found in the Legal Notice or Act that made it",
     "rows": [
      {
-      "commit": "L.N. 326 of 2026: S.L. 65.22",
+      "commit": "L.N. 311 of 2026: S.L. 327.616",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/326/eng/pdf",
-      "sha": "201bfbe7265b",
+      "read": "https://legislation.mt/eli/ln/2026/311/eng/pdf",
+      "sha": "d7786dd113fd",
       "verdict": "match_neither",
-      "why": "6 not in the instrument as published, e.g. fourth-schedule.md: sl6522 24 carriage of dangerous goods by road"
-     },
-     {
-      "commit": "Act XXI of 2026: Cap. 620",
-      "id": "",
-      "published": false,
-      "read": "https://legislation.mt/eli/act/2026/21/eng/pdf",
-      "sha": "9f351497c9c1",
-      "verdict": "match_neither",
-      "why": "10 not in the instrument as published, e.g. 10.md: part iv notification and the screening process"
+      "why": "2 not in the instrument as published, e.g. 3.md: sl 327616 inclusive education ba hons 3"
      },
      {
       "commit": "L.N. 313 of 2026: S.L. 327.567",
@@ -145,29 +136,37 @@
       "why": "2 not in the instrument as published, e.g. 4.md: fulltime"
      },
      {
-      "commit": "L.N. 320 of 2026: S.L. 327.501",
+      "commit": "L.N. 326 of 2026: S.L. 65.22",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/320/eng/pdf",
-      "sha": "3ee7663c119e",
+      "read": "https://legislation.mt/eli/ln/2026/326/eng/pdf",
+      "sha": "201bfbe7265b",
       "verdict": "match_neither",
-      "why": "1 not in the instrument as published, e.g. 10.md: under the auspices of the faculty sl327501 for the built env"
+      "why": "6 not in the instrument as published, e.g. fourth-schedule.md: sl6522 24 carriage of dangerous goods by road"
      },
      {
-      "commit": "L.N. 314 of 2026: S.L. 327.743",
+      "commit": "L.N. 318 of 2026: S.L. 327.244",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/314/eng/pdf",
-      "sha": "98f5018437a7",
+      "read": "https://legislation.mt/eli/ln/2026/318/eng/pdf",
+      "sha": "6ff6c09d38fe",
+      "verdict": "match_new"
+     },
+     {
+      "commit": "Act XXI of 2026: Cap. 620",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/act/2026/21/eng/pdf",
+      "sha": "9f351497c9c1",
       "verdict": "match_neither",
-      "why": "3 not in the instrument as published, e.g. 12.md: mathematics and risk management bsc hons under the auspices "
+      "why": "10 not in the instrument as published, e.g. 10.md: part iv notification and the screening process"
      }
     ],
     "sampled": 5,
     "unread": 0
    },
    "census": {
-    "checked": 723,
+    "checked": 724,
     "current": 5062,
     "gone": 0,
     "held": 5066,
@@ -178,14 +177,14 @@
     "repo": 5066,
     "source_in_scope": 5097
    },
-   "check_id": "mt-legislation-mt-20261209T150230Z",
+   "check_id": "mt-legislation-mt-20261210T050718Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-09T15:26:23Z",
+   "finished": "2026-12-10T05:26:38Z",
    "flags": [
     {
-     "detail": "5 of 5 read again by a second route disagree",
+     "detail": "4 of 5 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
@@ -197,7 +196,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 726,
+   "requests": 725,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -207,7 +206,7 @@
    },
    "snapshot": "2026-12-04",
    "source": "legislation-mt",
-   "started": "2026-12-09T15:02:30Z",
+   "started": "2026-12-10T05:07:18Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -220,16 +219,14 @@
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [
-     "S.L. 37.9: not read (https://legislation.mt/eli/sl/37.9/20200101/eng/pdf: not a PDF)"
-    ],
-    "files_checked": 5840,
+    "examples": [],
+    "files_checked": 6564,
     "laws_held": 5066,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's version held (laws.csv's newest, or the newest readable one) read from legislation.mt's ELI PDF (/eli/<law>/<YYYYMMDD>/eng/pdf, the file /getpdf/<snapshot> serves), parsed by the builder (parse_pdf.py with PyMuPDF 2.0, as the build; a PDF already read is not parsed again) and rendered (build.version_files) against the law's folder at the tip, file for file, spacing aside (the builder's rule: typesetting alone is never a change)",
-    "ok": false,
+    "ok": true,
     "swept": 724,
-    "unread": 1,
-    "versions_checked": 723,
+    "unread": 0,
+    "versions_checked": 724,
     "versions_differ": 0
    }
   }
