@@ -1,28 +1,28 @@
 {
- "amending_laws": 1872,
- "amendment": 2021,
+ "amending_laws": 1877,
+ "amendment": 2026,
  "chapters": 562,
- "commits": 12250,
+ "commits": 12267,
  "consolidated": 5066,
  "evidence": {
   "cited earlier": 56,
   "commencement": 175,
-  "date": 3135,
-  "law": 9728,
-  "margin note": 7082
+  "date": 3145,
+  "law": 9735,
+  "margin note": 7096
  },
  "evidence_cited": 56,
  "evidence_commencement": 175,
- "evidence_date": 3135,
- "evidence_law": 9728,
- "evidence_margin": 7082,
+ "evidence_date": 3145,
+ "evidence_law": 9735,
+ "evidence_margin": 7096,
  "evidence_none": 0,
  "first": "1834-06-28",
- "last": "2026-11-20",
+ "last": "2026-11-27",
  "laws": 5097,
  "subsidiary": 4535,
  "today": "2026-10-28",
  "unexplained": 246,
  "unreadable": 43,
- "versions": 8289
+ "versions": 8293
 }
