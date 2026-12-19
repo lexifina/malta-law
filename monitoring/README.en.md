@@ -6,19 +6,21 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Malta only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-18 05:28 UTC, Government Gazette: Acts and Legal Notices (as listed on legislation.mt): 13 addresses read; 0 added, 1 changed, 0 removed; changes found; 18 not published, 0 of them with no reason. Flags: `verify-differ`, `audit-disagrees`.
+**Last check:** 2026-12-19 05:30 UTC, Government Gazette: Acts and Legal Notices (as listed on legislation.mt): 17 addresses read; 0 added, 1 changed, 0 removed; changes found; 18 not published, 0 of them with no reason. Flags: `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [legislation.mt: Laws of Malta (Chapters and subsidiary legislation)](https://legislation.mt/Legislation) | `cap/`, `sl/`, `laws.csv` | daily | 2026-12-18 05:27 UTC | changes found | watched: the English consolidated versions are compared, as this repository holds the English text |
-| [Government Gazette: Acts and Legal Notices (as listed on legislation.mt)](https://legislation.mt/eli/eli-update-feed.atom) | `cap/`, `sl/` | daily | 2026-12-18 05:28 UTC | changes found | watched: the Gazette's own site (gov.mt) answers automated readers with a browser challenge, so its Acts and Legal Notices are read on legislation.mt; their changes reach this repository through legislation.mt's consolidated versions |
+| [legislation.mt: Laws of Malta (Chapters and subsidiary legislation)](https://legislation.mt/Legislation) | `cap/`, `sl/`, `laws.csv` | daily | 2026-12-19 05:29 UTC | changes found | watched: the English consolidated versions are compared, as this repository holds the English text |
+| [Government Gazette: Acts and Legal Notices (as listed on legislation.mt)](https://legislation.mt/eli/eli-update-feed.atom) | `cap/`, `sl/` | daily | 2026-12-19 05:30 UTC | changes found | watched: the Gazette's own site (gov.mt) answers automated readers with a browser challenge, so its Acts and Legal Notices are read on legislation.mt; their changes reach this repository through legislation.mt's consolidated versions |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-19 05:29](checks/2026-12.md#mt-gazette-20261219t052954z) | gazette | 17 | 0 | 1 | 0 | 18 (0) | changes found `audit-disagrees` | — |
+| [2026-12-19 05:08](checks/2026-12.md#mt-legislation-mt-20261219t050848z) | legislation-mt | 734 | 0 | 3 | 0 | 39 (0) | changes found `audit-disagrees` | [3](https://github.com/lexifina/malta-law/compare/972e6063f94e...aa7ea583cf4c) |
 | [2026-12-18 05:27](checks/2026-12.md#mt-gazette-20261218t052734z) | gazette | 13 | 0 | 1 | 0 | 18 (0) | changes found `verify-differ` `audit-disagrees` | — |
 | [2026-12-18 05:06](checks/2026-12.md#mt-legislation-mt-20261218t050611z) | legislation-mt | 742 | 0 | 6 | 0 | 39 (0) | changes found `audit-disagrees` | [8](https://github.com/lexifina/malta-law/compare/0e1a39c33988...6c5eda3f4abc) |
 | [2026-12-17 05:27](checks/2026-12.md#mt-gazette-20261217t052749z) | gazette | 14 | 3 | 0 | 0 | 19 (0) | changes found `verify-differ` `audit-disagrees` | — |
