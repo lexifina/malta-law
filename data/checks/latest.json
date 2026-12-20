@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-19T05:30:50Z",
+ "generated": "2026-12-20T05:24:41Z",
  "latest": {
   "gazette|malta/national/acts": {
    "attempt": 1,
    "audit": {
-    "match_neither": 5,
-    "match_new": 0,
+    "match_neither": 4,
+    "match_new": 1,
     "match_old": 0,
     "method": "the Acts and Legal Notices as published: legislation.mt's PDF of each (/eli/<act|ln>/<year>/<number>/eng/pdf, eli:legal_value official: the Government Gazette's text; check, update and verify read the consolidated laws): a seeded sample of the commits crediting an Act or Legal Notice of the window; every run of words a change put in a file (letters and digits; the consolidation's margin history and cross references not counted) found in the amending law as published; a new law's every unit found in the Legal Notice or Act that made it",
     "rows": [
@@ -19,22 +19,21 @@
       "why": "8 not in the instrument as published, e.g. 16.md: 11"
      },
      {
-      "commit": "L.N. 329 of 2026: S.L. 549.100, S.L. 549.97",
+      "commit": "L.N. 329 of 2026: S.L. 549.77",
       "id": "",
       "published": false,
       "read": "https://legislation.mt/eli/ln/2026/329/eng/pdf",
-      "sha": "c364254dfd92",
-      "verdict": "match_neither",
-      "why": "1 not in the instrument as published, e.g. schedule-iii.md: sl54997 of environmental damage 15"
+      "sha": "c84a8c60f06a",
+      "verdict": "match_new"
      },
      {
-      "commit": "L.N. 329 of 2026: S.L. 549.46, S.L. 549.63, S.L. 549.76",
+      "commit": "L.N. 330 of 2026: S.L. 549.80",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/329/eng/pdf",
-      "sha": "7f5e43bf6c38",
+      "read": "https://legislation.mt/eli/ln/2026/330/eng/pdf",
+      "sha": "5864969123fb",
       "verdict": "match_neither",
-      "why": "2 not in the instrument as published, e.g. 19.md: the corpus delicti including the vehicle if applicable"
+      "why": "2 not in the instrument as published, e.g. 5.md: prġevented"
      },
      {
       "commit": "L.N. 327 of 2026: S.L. 549.172",
@@ -46,13 +45,13 @@
       "why": "4 not in the instrument as published, e.g. 35.md: ln 327 of 2026"
      },
      {
-      "commit": "Act XXIII of 2026: Cap. 630",
+      "commit": "L.N. 329 of 2026: S.L. 549.100, S.L. 549.97",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/act/2026/23/eng/pdf",
-      "sha": "88070a2ab07e",
+      "read": "https://legislation.mt/eli/ln/2026/329/eng/pdf",
+      "sha": "c364254dfd92",
       "verdict": "match_neither",
-      "why": "3 not in the instrument as published, e.g. 16.md: xxiii20269"
+      "why": "1 not in the instrument as published, e.g. schedule-iii.md: sl54997 of environmental damage 15"
      }
     ],
     "sampled": 5,
@@ -68,38 +67,36 @@
     "repo": 10,
     "source_in_scope": 28
    },
-   "check_id": "mt-gazette-20261219T052954Z",
+   "check_id": "mt-gazette-20261220T052407Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-19T05:30:48Z",
+   "finished": "2026-12-20T05:24:40Z",
    "flags": [
     {
-     "detail": "5 of 5 read again by a second route disagree",
+     "detail": "4 of 5 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
    "gap": 18,
-   "note": "Acts and Legal Notices published from 2026-11-27 (the newest version held here) on: 28, of which 10 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,044 Acts and 14,391 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 1 Acts and Legal Notices, 0 laws",
-   "outcome": "changed",
+   "note": "Acts and Legal Notices published from 2026-11-27 (the newest version held here) on: 28, of which 10 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,044 Acts and 14,391 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 0 Acts and Legal Notices, 0 laws",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 17,
+   "requests": 16,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "L.N. 329 of 2026"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-15",
    "source": "gazette",
-   "started": "2026-12-19T05:29:54Z",
+   "started": "2026-12-20T05:24:07Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -125,54 +122,53 @@
   "legislation-mt|malta/national/acts": {
    "attempt": 1,
    "audit": {
-    "match_neither": 5,
-    "match_new": 0,
+    "match_neither": 3,
+    "match_new": 2,
     "match_old": 0,
     "method": "the Acts and Legal Notices as published: legislation.mt's PDF of each (/eli/<act|ln>/<year>/<number>/eng/pdf, eli:legal_value official: the Government Gazette's text; check, update and verify read the consolidated laws): changes this check published, then a seeded sample of the repository's amendment commits since 2024; every run of words a change put in a file (letters and digits; the consolidation's margin history and cross references not counted) found in the amending law as published; a new law's every unit found in the Legal Notice or Act that made it",
     "rows": [
      {
-      "commit": "L.N. 329 of 2026: S.L. 549.100, S.L. 549.97",
-      "id": "S.L. 549.100,S.L. 549.97",
-      "published": true,
-      "read": "https://legislation.mt/eli/ln/2026/329/eng/pdf",
-      "verdict": "match_neither",
-      "why": "1 not in the instrument as published, e.g. schedule-iii.md: sl54997 of environmental damage 15"
-     },
-     {
-      "commit": "L.N. 323 of 2026: S.L. 327.693",
+      "commit": "L.N. 178 of 2026: S.L. 371.24, S.L. 376.11",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/323/eng/pdf",
-      "sha": "8f3e1b5797c0",
-      "verdict": "match_neither",
-      "why": "3 not in the instrument as published, e.g. 4.md: sl 327693 2 assistance course"
+      "read": "https://legislation.mt/eli/ln/2026/178/eng/pdf",
+      "sha": "f7097cdf4146",
+      "verdict": "match_new"
      },
      {
-      "commit": "L.N. 320 of 2026: S.L. 327.501",
+      "commit": "L.N. 328 of 2026: S.L. 549.81",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/320/eng/pdf",
-      "sha": "3ee7663c119e",
-      "verdict": "match_neither",
-      "why": "1 not in the instrument as published, e.g. 10.md: under the auspices of the faculty sl327501 for the built env"
+      "read": "https://legislation.mt/eli/ln/2026/328/eng/pdf",
+      "sha": "6092f4857049",
+      "verdict": "match_new"
      },
      {
-      "commit": "L.N. 319 of 2026: S.L. 327.500",
+      "commit": "L.N. 316 of 2026: S.L. 327.269",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/319/eng/pdf",
-      "sha": "fb94e51c0b48",
+      "read": "https://legislation.mt/eli/ln/2026/316/eng/pdf",
+      "sha": "afccc4aa8d97",
       "verdict": "match_neither",
-      "why": "4 not in the instrument as published, e.g. 10.md: under the auspices of the faculty sl327500 for the built env"
+      "why": "3 not in the instrument as published, e.g. 14.md: bsc hons under the auspices of sl327269 the faculty of healt"
      },
      {
-      "commit": "L.N. 329 of 2026: S.L. 549.100, S.L. 549.97",
+      "commit": "L.N. 334 of 2026: S.L. 549.79",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/329/eng/pdf",
-      "sha": "c364254dfd92",
+      "read": "https://legislation.mt/eli/ln/2026/334/eng/pdf",
+      "sha": "c44ce43025e3",
       "verdict": "match_neither",
-      "why": "1 not in the instrument as published, e.g. schedule-iii.md: sl54997 of environmental damage 15"
+      "why": "8 not in the instrument as published, e.g. 16.md: 11"
+     },
+     {
+      "commit": "L.N. 314 of 2026: S.L. 327.743",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/314/eng/pdf",
+      "sha": "98f5018437a7",
+      "verdict": "match_neither",
+      "why": "3 not in the instrument as published, e.g. 12.md: mathematics and risk management bsc hons under the auspices "
      }
     ],
     "sampled": 5,
@@ -190,70 +186,50 @@
     "repo": 5067,
     "source_in_scope": 5098
    },
-   "check_id": "mt-legislation-mt-20261219T050848Z",
-   "commits": {
-    "count": 3,
-    "from": "972e6063f94e8c66bae178504a482e716f2a4449",
-    "to": "aa7ea583cf4c6b4aa1c2511534b350ed3abfb0fe"
-   },
+   "check_id": "mt-legislation-mt-20261220T050510Z",
+   "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-19T05:29:54Z",
+   "finished": "2026-12-20T05:24:07Z",
    "flags": [
     {
-     "detail": "5 of 5 read again by a second route disagree",
+     "detail": "3 of 5 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
    "gap": 39,
-   "note": "5101 Chapters and pieces of subsidiary legislation in the ELI sitemap; pages read this check: 3; a held law whose entry has not changed since 2026-11-27 (the newest version held: the repository read every law after it) counts as current without reading its page; also in the sitemap, not counted as gaps: 14,392 Legal Notices, 2,044 Acts, 190 local council by-laws (eli/lcbl), eli/slra: 1 (Acts and Legal Notices: the gazette source; by-laws and the other entries are not Chapters or subsidiary legislation, and eli/slra shows no law)",
-   "outcome": "changed",
+   "note": "5101 Chapters and pieces of subsidiary legislation in the ELI sitemap; pages read this check: 0; a held law whose entry has not changed since 2026-11-27 (the newest version held: the repository read every law after it) counts as current without reading its page; also in the sitemap, not counted as gaps: 14,392 Legal Notices, 2,044 Acts, 190 local council by-laws (eli/lcbl), eli/slra: 1 (Acts and Legal Notices: the gazette source; by-laws and the other entries are not Chapters or subsidiary legislation, and eli/slra shows no law)",
+   "outcome": "no-change",
    "published": {
     "added": [],
-    "changed": [
-     "S.L. 549.100",
-     "S.L. 549.172",
-     "S.L. 549.97"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 734,
+   "requests": 725,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "S.L. 549.97",
-     "S.L. 549.100",
-     "S.L. 549.172"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-17",
    "source": "legislation-mt",
-   "started": "2026-12-19T05:08:48Z",
+   "started": "2026-12-20T05:05:10Z",
    "unexplained": 0,
    "update": {
     "added": 0,
-    "changed": 1,
-    "commits": 3,
-    "corrected_laws": [
-     "sl/549.172"
-    ],
-    "corrections": 1,
-    "documentation": {
-     "added": 0,
-     "out_of_force": 0,
-     "updated": 3
-    },
+    "changed": 0,
+    "commits": 0,
+    "corrections": 0,
     "kept": 0,
     "no_new_version": 0,
-    "read": 3
+    "read": 0
    },
    "verify": {
     "cycle_days": 7,
     "examples": [],
-    "files_checked": 8675,
+    "files_checked": 6481,
     "laws_held": 5067,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's version held (laws.csv's newest, or the newest readable one) read from legislation.mt's ELI PDF (/eli/<law>/<YYYYMMDD>/eng/pdf, the file /getpdf/<snapshot> serves), parsed by the builder (parse_pdf.py with PyMuPDF 2.0, as the build; a PDF already read is not parsed again) and rendered (build.version_files) against the law's folder at the tip, file for file, spacing aside (the builder's rule: typesetting alone is never a change)",
     "ok": true,
