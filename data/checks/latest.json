@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T21:23:54Z",
+ "generated": "2026-12-29T05:25:54Z",
  "latest": {
   "gazette|malta/national/acts": {
    "attempt": 1,
@@ -22,50 +22,31 @@
     "repo": 0,
     "source_in_scope": 16
    },
-   "check_id": "mt-gazette-20261226T212316Z",
+   "check_id": "mt-gazette-20261229T052550Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-26T21:23:52Z",
+   "finished": "2026-12-29T05:25:53Z",
    "flags": [],
    "gap": 16,
-   "note": "Acts and Legal Notices published from 2026-12-06 (the newest version held here) on: 16, of which 0 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,047 Acts and 14,400 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 17 Acts and Legal Notices, 0 laws",
-   "outcome": "changed",
+   "note": "Acts and Legal Notices published from 2026-12-06 (the newest version held here) on: 16, of which 0 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,047 Acts and 14,400 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 0 Acts and Legal Notices, 0 laws",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 19,
+   "requests": 2,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "Act XXIV of 2026",
-     "Act XXV of 2026",
-     "Act XXVI of 2026",
-     "L.N. 354 of 2026",
-     "L.N. 355 of 2026",
-     "L.N. 356 of 2026",
-     "L.N. 357 of 2026",
-     "L.N. 358 of 2026",
-     "L.N. 359 of 2026",
-     "L.N. 360 of 2026",
-     "L.N. 361 of 2026",
-     "L.N. 362 of 2026"
-    ],
-    "changed": [
-     "L.N. 345 of 2026",
-     "L.N. 346 of 2026",
-     "L.N. 347 of 2026",
-     "L.N. 348 of 2026",
-     "L.N. 349 of 2026"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-24",
    "source": "gazette",
-   "started": "2026-12-26T21:23:16Z",
+   "started": "2026-12-29T05:25:50Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -91,51 +72,58 @@
   "legislation-mt|malta/national/acts": {
    "attempt": 1,
    "audit": {
-    "match_neither": 2,
+    "match_neither": 4,
     "match_new": 1,
     "match_old": 0,
     "method": "the Acts and Legal Notices as published: legislation.mt's PDF of each (/eli/<act|ln>/<year>/<number>/eng/pdf, eli:legal_value official: the Government Gazette's text; check, update and verify read the consolidated laws): changes this check published, then a seeded sample of the repository's amendment commits since 2024; every run of words a change put in a file (letters and digits; the consolidation's margin history and cross references not counted) found in the amending law as published; a new law's every unit found in the Legal Notice or Act that made it",
     "rows": [
      {
-      "commit": "S.L. 345.32: Multiple-Vote Share Structures Regulations as consolidated on 2026-12-04",
-      "id": "S.L. 345.32",
-      "published": true,
-      "verdict": "unread",
-      "why": "no Act or Legal Notice named for it"
-     },
-     {
-      "commit": "S.L. 484.2: Securitisation Act (Fees) Regulations as consolidated on 2026-12-04",
-      "id": "S.L. 484.2",
-      "published": true,
-      "verdict": "unread",
-      "why": "no Act or Legal Notice named for it"
-     },
-     {
-      "commit": "L.N. 345 of 2026: S.L. 123.203, S.L. 364.19",
-      "id": "S.L. 123.203,S.L. 364.19",
-      "published": true,
-      "read": "https://legislation.mt/eli/ln/2026/345/eng/pdf",
+      "commit": "Act XXI of 2026: Cap. 620",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/act/2026/21/eng/pdf",
+      "sha": "9f351497c9c1",
       "verdict": "match_neither",
-      "why": "1 not in the instrument as published, e.g. 3.md: property acquired not been situated in a special designated "
+      "why": "10 not in the instrument as published, e.g. 10.md: part iv notification and the screening process"
      },
      {
-      "commit": "L.N. 346 of 2026: S.L. 364.15, S.L. 364.17",
-      "id": "S.L. 364.15,S.L. 364.17",
-      "published": true,
-      "read": "https://legislation.mt/eli/ln/2026/346/eng/pdf",
+      "commit": "L.N. 331 of 2026: S.L. 549.29",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/331/eng/pdf",
+      "sha": "bf5a8d2927b0",
+      "verdict": "match_neither",
+      "why": "7 not in the instrument as published, e.g. 1.md: repealed by legal notice 331"
+     },
+     {
+      "commit": "L.N. 329 of 2026: S.L. 549.77",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/329/eng/pdf",
+      "sha": "c84a8c60f06a",
       "verdict": "match_new"
      },
      {
-      "commit": "L.N. 349 of 2026: S.L. 623.6",
-      "id": "S.L. 623.6",
-      "published": true,
-      "read": "https://legislation.mt/eli/ln/2026/349/eng/pdf",
+      "commit": "L.N. 321 of 2026: S.L. 327.718",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/321/eng/pdf",
+      "sha": "3063a38ec3b3",
       "verdict": "match_neither",
-      "why": "23 not in the instrument as published, e.g. 10.md: sl 62306 14 third party property"
+      "why": "2 not in the instrument as published, e.g. 1.md: byelaws1"
+     },
+     {
+      "commit": "L.N. 317 of 2026: S.L. 327.698",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/317/eng/pdf",
+      "sha": "e16f3bb8ef36",
+      "verdict": "match_neither",
+      "why": "2 not in the instrument as published, e.g. 3.md: intermediate level those with a grade b in 6th category biol"
      }
     ],
     "sampled": 5,
-    "unread": 2
+    "unread": 0
    },
    "census": {
     "checked": 725,
@@ -143,87 +131,56 @@
     "gone": 0,
     "held": 5069,
     "newest_at_source": "S.L. 623.6, entry of 2026-12-23",
-    "newest_in_repo": "S.L. 487.9, version of 2026-12-01",
+    "newest_in_repo": "S.L. 376.12, version of 2026-12-06",
     "out_of_scope": 192,
     "pending": 4,
     "repo": 5069,
     "source_in_scope": 5100
    },
-   "check_id": "mt-legislation-mt-20261226T205923Z",
-   "commits": {
-    "count": 8,
-    "from": "15f16c74a037c9aeae24de09455c92f3a353a14b",
-    "to": "7cb4ae8d11fd1f8b07ba2c50413694edd9f47014"
-   },
+   "check_id": "mt-legislation-mt-20261229T050654Z",
+   "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-26T21:23:16Z",
+   "finished": "2026-12-29T05:25:50Z",
    "flags": [
     {
-     "detail": "2 of 5 read again by a second route disagree",
+     "detail": "4 of 5 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
    "gap": 39,
-   "note": "5103 Chapters and pieces of subsidiary legislation in the ELI sitemap; pages read this check: 9; a held law whose entry has not changed since 2026-12-01 (the newest version held: the repository read every law after it) counts as current without reading its page; also in the sitemap, not counted as gaps: 14,401 Legal Notices, 2,047 Acts, 190 local council by-laws (eli/lcbl), eli/slra: 1 (Acts and Legal Notices: the gazette source; by-laws and the other entries are not Chapters or subsidiary legislation, and eli/slra shows no law)",
-   "outcome": "changed",
+   "note": "5103 Chapters and pieces of subsidiary legislation in the ELI sitemap; pages read this check: 0; a held law whose entry has not changed since 2026-12-06 (the newest version held: the repository read every law after it) counts as current without reading its page; also in the sitemap, not counted as gaps: 14,401 Legal Notices, 2,047 Acts, 190 local council by-laws (eli/lcbl), eli/slra: 1 (Acts and Legal Notices: the gazette source; by-laws and the other entries are not Chapters or subsidiary legislation, and eli/slra shows no law)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "S.L. 345.32",
-     "S.L. 484.2"
-    ],
-    "changed": [
-     "S.L. 123.203",
-     "S.L. 364.15",
-     "S.L. 364.17",
-     "S.L. 364.19",
-     "S.L. 371.25",
-     "S.L. 376.12",
-     "S.L. 623.6"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
    },
-   "requests": 754,
+   "requests": 726,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "S.L. 484.2",
-     "S.L. 345.32"
-    ],
-    "changed": [
-     "S.L. 364.17",
-     "S.L. 364.15",
-     "S.L. 623.6",
-     "S.L. 123.203",
-     "S.L. 364.19",
-     "S.L. 371.25",
-     "S.L. 376.12"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-23",
    "source": "legislation-mt",
-   "started": "2026-12-26T20:59:23Z",
+   "started": "2026-12-29T05:06:54Z",
    "unexplained": 0,
    "update": {
-    "added": 2,
-    "changed": 5,
-    "commits": 8,
+    "added": 0,
+    "changed": 0,
+    "commits": 0,
     "corrections": 0,
-    "documentation": {
-     "added": 2,
-     "out_of_force": 0,
-     "updated": 7
-    },
     "kept": 0,
     "no_new_version": 0,
-    "read": 9
+    "read": 0
    },
    "verify": {
     "cycle_days": 7,
     "examples": [],
-    "files_checked": 6539,
+    "files_checked": 5795,
     "laws_held": 5069,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's version held (laws.csv's newest, or the newest readable one) read from legislation.mt's ELI PDF (/eli/<law>/<YYYYMMDD>/eng/pdf, the file /getpdf/<snapshot> serves), parsed by the builder (parse_pdf.py with PyMuPDF 2.0, as the build; a PDF already read is not parsed again) and rendered (build.version_files) against the law's folder at the tip, file for file, spacing aside (the builder's rule: typesetting alone is never a change)",
     "ok": true,
