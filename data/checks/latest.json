@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:29:59Z",
+ "generated": "2027-01-01T05:26:13Z",
  "latest": {
   "gazette|malta/national/acts": {
    "attempt": 1,
@@ -31,37 +31,31 @@
     "repo": 1,
     "source_in_scope": 19
    },
-   "check_id": "mt-gazette-20261231T052936Z",
+   "check_id": "mt-gazette-20270101T052558Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-31T05:29:58Z",
+   "finished": "2027-01-01T05:26:12Z",
    "flags": [],
    "gap": 18,
-   "note": "Acts and Legal Notices published from 2026-12-11 (the newest version held here) on: 19, of which 1 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,047 Acts and 14,403 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 4 Acts and Legal Notices, 0 laws",
-   "outcome": "changed",
+   "note": "Acts and Legal Notices published from 2026-12-11 (the newest version held here) on: 19, of which 1 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,047 Acts and 14,403 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 0 Acts and Legal Notices, 0 laws",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 10,
+   "requests": 8,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "L.N. 363 of 2026",
-     "L.N. 364 of 2026",
-     "L.N. 365 of 2026"
-    ],
-    "changed": [
-     "L.N. 350 of 2026"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-29",
    "source": "gazette",
-   "started": "2026-12-31T05:29:36Z",
+   "started": "2027-01-01T05:25:58Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -87,52 +81,57 @@
   "legislation-mt|malta/national/acts": {
    "attempt": 1,
    "audit": {
-    "match_neither": 1,
+    "match_neither": 3,
     "match_new": 2,
     "match_old": 0,
     "method": "the Acts and Legal Notices as published: legislation.mt's PDF of each (/eli/<act|ln>/<year>/<number>/eng/pdf, eli:legal_value official: the Government Gazette's text; check, update and verify read the consolidated laws): changes this check published, then a seeded sample of the repository's amendment commits since 2024; every run of words a change put in a file (letters and digits; the consolidation's margin history and cross references not counted) found in the amending law as published; a new law's every unit found in the Legal Notice or Act that made it",
     "rows": [
      {
-      "commit": "S.L. 217.30: International Protection and Immigration Management Regulations as consolidated on 2026-12-11",
-      "id": "S.L. 217.30",
-      "published": true,
-      "verdict": "unread",
-      "why": "no Act or Legal Notice named for it"
-     },
-     {
-      "commit": "S.L. 420.10: International Protection and Immigration Management Regulations as consolidated on 2026-12-11",
-      "id": "S.L. 420.10",
-      "published": true,
-      "verdict": "unread",
-      "why": "no Act or Legal Notice named for it"
-     },
-     {
       "commit": "L.N. 350 of 2026: S.L. 217.12, S.L. 217.28, S.L. 217.8, S.L. 420.7",
-      "id": "S.L. 217.12,S.L. 217.28,S.L. 217.8,S.L. 420.7",
-      "published": true,
+      "id": "",
+      "published": false,
       "read": "https://legislation.mt/eli/ln/2026/350/eng/pdf",
+      "sha": "6010318458c3",
       "verdict": "match_new"
      },
      {
-      "commit": "L.N. 314 of 2026: S.L. 327.743",
+      "commit": "L.N. 329 of 2026: S.L. 549.46, S.L. 549.63, S.L. 549.76",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/314/eng/pdf",
-      "sha": "16dde74f1bfd",
+      "read": "https://legislation.mt/eli/ln/2026/329/eng/pdf",
+      "sha": "3c9167cdfe8c",
       "verdict": "match_neither",
-      "why": "3 not in the instrument as published, e.g. 12.md: mathematics and risk management bsc hons under the auspices "
+      "why": "2 not in the instrument as published, e.g. 19.md: the corpus delicti including the vehicle if applicable"
      },
      {
-      "commit": "L.N. 179 of 2026: S.L. 371.23",
+      "commit": "L.N. 345 of 2026: S.L. 123.203, S.L. 364.19",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/179/eng/pdf",
-      "sha": "b444e5a51ff6",
+      "read": "https://legislation.mt/eli/ln/2026/345/eng/pdf",
+      "sha": "036e02181846",
+      "verdict": "match_neither",
+      "why": "1 not in the instrument as published, e.g. 3.md: property acquired not been situated in a special designated "
+     },
+     {
+      "commit": "L.N. 340 of 2026: S.L. 123.148",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/340/eng/pdf",
+      "sha": "55bc8a365018",
       "verdict": "match_new"
+     },
+     {
+      "commit": "L.N. 315 of 2026: S.L. 327.425",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/315/eng/pdf",
+      "sha": "8b14077616bf",
+      "verdict": "match_neither",
+      "why": "1 not in the instrument as published, e.g. 6.md: bachelor of science honours bsc hons degree course under the"
      }
     ],
     "sampled": 5,
-    "unread": 2
+    "unread": 0
    },
    "census": {
     "checked": 725,
@@ -140,81 +139,56 @@
     "gone": 0,
     "held": 5071,
     "newest_at_source": "S.L. 420.10, entry of 2026-12-28",
-    "newest_in_repo": "S.L. 376.12, version of 2026-12-06",
+    "newest_in_repo": "S.L. 420.10, version of 2026-12-11",
     "out_of_scope": 192,
     "pending": 4,
     "repo": 5071,
     "source_in_scope": 5102
    },
-   "check_id": "mt-legislation-mt-20261231T050810Z",
-   "commits": {
-    "count": 4,
-    "from": "3ececba08963387ac5c63faeaf66b91228a633a4",
-    "to": "318254e36ef89c2e28ec1f6294be04799bbb4d99"
-   },
+   "check_id": "mt-legislation-mt-20270101T050721Z",
+   "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2026-12-31T05:29:36Z",
+   "finished": "2027-01-01T05:25:58Z",
    "flags": [
     {
-     "detail": "1 of 5 read again by a second route disagree",
+     "detail": "3 of 5 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
    "gap": 39,
-   "note": "5105 Chapters and pieces of subsidiary legislation in the ELI sitemap; pages read this check: 6; a held law whose entry has not changed since 2026-12-06 (the newest version held: the repository read every law after it) counts as current without reading its page; also in the sitemap, not counted as gaps: 14,404 Legal Notices, 2,047 Acts, 190 local council by-laws (eli/lcbl), eli/slra: 1 (Acts and Legal Notices: the gazette source; by-laws and the other entries are not Chapters or subsidiary legislation, and eli/slra shows no law)",
-   "outcome": "changed",
+   "note": "5105 Chapters and pieces of subsidiary legislation in the ELI sitemap; pages read this check: 0; a held law whose entry has not changed since 2026-12-11 (the newest version held: the repository read every law after it) counts as current without reading its page; also in the sitemap, not counted as gaps: 14,404 Legal Notices, 2,047 Acts, 190 local council by-laws (eli/lcbl), eli/slra: 1 (Acts and Legal Notices: the gazette source; by-laws and the other entries are not Chapters or subsidiary legislation, and eli/slra shows no law)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "S.L. 217.30",
-     "S.L. 420.10"
-    ],
-    "changed": [
-     "S.L. 217.12",
-     "S.L. 217.28",
-     "S.L. 217.8",
-     "S.L. 420.7"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
    },
-   "requests": 745,
+   "requests": 726,
    "runner": "lawwatch malta (9584dc4cc0)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "S.L. 217.30",
-     "S.L. 420.10"
-    ],
-    "changed": [
-     "S.L. 420.7",
-     "S.L. 217.12",
-     "S.L. 217.8",
-     "S.L. 217.28"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-28",
    "source": "legislation-mt",
-   "started": "2026-12-31T05:08:10Z",
+   "started": "2027-01-01T05:07:21Z",
    "unexplained": 0,
    "update": {
-    "added": 2,
-    "changed": 1,
-    "commits": 4,
+    "added": 0,
+    "changed": 0,
+    "commits": 0,
     "corrections": 0,
-    "documentation": {
-     "added": 2,
-     "out_of_force": 1,
-     "updated": 4
-    },
     "kept": 0,
     "no_new_version": 0,
-    "read": 6
+    "read": 0
    },
    "verify": {
     "cycle_days": 7,
     "examples": [],
-    "files_checked": 8751,
+    "files_checked": 6480,
     "laws_held": 5071,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's version held (laws.csv's newest, or the newest readable one) read from legislation.mt's ELI PDF (/eli/<law>/<YYYYMMDD>/eng/pdf, the file /getpdf/<snapshot> serves), parsed by the builder (parse_pdf.py with PyMuPDF 2.0, as the build; a PDF already read is not parsed again) and rendered (build.version_files) against the law's folder at the tip, file for file, spacing aside (the builder's rule: typesetting alone is never a change)",
     "ok": true,
