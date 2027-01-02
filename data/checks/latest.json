@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:26:13Z",
+ "generated": "2027-01-02T05:21:15Z",
  "latest": {
   "gazette|malta/national/acts": {
    "attempt": 1,
@@ -31,11 +31,11 @@
     "repo": 1,
     "source_in_scope": 19
    },
-   "check_id": "mt-gazette-20270101T052558Z",
+   "check_id": "mt-gazette-20270102T052059Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2027-01-01T05:26:12Z",
+   "finished": "2027-01-02T05:21:14Z",
    "flags": [],
    "gap": 18,
    "note": "Acts and Legal Notices published from 2026-12-11 (the newest version held here) on: 19, of which 1 are held here (credited by a commit, or every law they name holds a version from their day on); the sitemap lists 2,047 Acts and 14,403 Legal Notices in all, the older ones held through the consolidated versions or before this repository's history; pages read this check: 0 Acts and Legal Notices, 0 laws",
@@ -55,7 +55,7 @@
    },
    "snapshot": "2026-12-29",
    "source": "gazette",
-   "started": "2027-01-01T05:25:58Z",
+   "started": "2027-01-02T05:20:59Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -81,53 +81,52 @@
   "legislation-mt|malta/national/acts": {
    "attempt": 1,
    "audit": {
-    "match_neither": 3,
-    "match_new": 2,
+    "match_neither": 2,
+    "match_new": 3,
     "match_old": 0,
     "method": "the Acts and Legal Notices as published: legislation.mt's PDF of each (/eli/<act|ln>/<year>/<number>/eng/pdf, eli:legal_value official: the Government Gazette's text; check, update and verify read the consolidated laws): changes this check published, then a seeded sample of the repository's amendment commits since 2024; every run of words a change put in a file (letters and digits; the consolidation's margin history and cross references not counted) found in the amending law as published; a new law's every unit found in the Legal Notice or Act that made it",
     "rows": [
      {
-      "commit": "L.N. 350 of 2026: S.L. 217.12, S.L. 217.28, S.L. 217.8, S.L. 420.7",
+      "commit": "L.N. 343 of 2026: S.L. 123.165",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/350/eng/pdf",
-      "sha": "6010318458c3",
+      "read": "https://legislation.mt/eli/ln/2026/343/eng/pdf",
+      "sha": "21f6c4a037b0",
       "verdict": "match_new"
      },
      {
-      "commit": "L.N. 329 of 2026: S.L. 549.46, S.L. 549.63, S.L. 549.76",
+      "commit": "L.N. 342 of 2026: S.L. 123.134",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/342/eng/pdf",
+      "sha": "c5fa2cb79b74",
+      "verdict": "match_neither",
+      "why": "1 not in the instrument as published, e.g. 3.md: ln 342 of 2026"
+     },
+     {
+      "commit": "L.N. 329 of 2026: S.L. 549.77",
       "id": "",
       "published": false,
       "read": "https://legislation.mt/eli/ln/2026/329/eng/pdf",
-      "sha": "3c9167cdfe8c",
-      "verdict": "match_neither",
-      "why": "2 not in the instrument as published, e.g. 19.md: the corpus delicti including the vehicle if applicable"
-     },
-     {
-      "commit": "L.N. 345 of 2026: S.L. 123.203, S.L. 364.19",
-      "id": "",
-      "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/345/eng/pdf",
-      "sha": "036e02181846",
-      "verdict": "match_neither",
-      "why": "1 not in the instrument as published, e.g. 3.md: property acquired not been situated in a special designated "
-     },
-     {
-      "commit": "L.N. 340 of 2026: S.L. 123.148",
-      "id": "",
-      "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/340/eng/pdf",
-      "sha": "55bc8a365018",
+      "sha": "0a0a347a51b5",
       "verdict": "match_new"
      },
      {
-      "commit": "L.N. 315 of 2026: S.L. 327.425",
+      "commit": "L.N. 319 of 2026: S.L. 327.500",
       "id": "",
       "published": false,
-      "read": "https://legislation.mt/eli/ln/2026/315/eng/pdf",
-      "sha": "8b14077616bf",
+      "read": "https://legislation.mt/eli/ln/2026/319/eng/pdf",
+      "sha": "a56d561f314b",
       "verdict": "match_neither",
-      "why": "1 not in the instrument as published, e.g. 6.md: bachelor of science honours bsc hons degree course under the"
+      "why": "4 not in the instrument as published, e.g. 10.md: under the auspices of the faculty sl327500 for the built env"
+     },
+     {
+      "commit": "L.N. 341 of 2026: S.L. 123.160",
+      "id": "",
+      "published": false,
+      "read": "https://legislation.mt/eli/ln/2026/341/eng/pdf",
+      "sha": "78dfcdee4f71",
+      "verdict": "match_new"
      }
     ],
     "sampled": 5,
@@ -145,14 +144,14 @@
     "repo": 5071,
     "source_in_scope": 5102
    },
-   "check_id": "mt-legislation-mt-20270101T050721Z",
+   "check_id": "mt-legislation-mt-20270102T050205Z",
    "commits": null,
    "corpus": "malta/national/acts",
    "error": null,
-   "finished": "2027-01-01T05:25:58Z",
+   "finished": "2027-01-02T05:20:59Z",
    "flags": [
     {
-     "detail": "3 of 5 read again by a second route disagree",
+     "detail": "2 of 5 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
@@ -174,7 +173,7 @@
    },
    "snapshot": "2026-12-28",
    "source": "legislation-mt",
-   "started": "2027-01-01T05:07:21Z",
+   "started": "2027-01-02T05:02:05Z",
    "unexplained": 0,
    "update": {
     "added": 0,
@@ -188,7 +187,7 @@
    "verify": {
     "cycle_days": 7,
     "examples": [],
-    "files_checked": 6480,
+    "files_checked": 11364,
     "laws_held": 5071,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's version held (laws.csv's newest, or the newest readable one) read from legislation.mt's ELI PDF (/eli/<law>/<YYYYMMDD>/eng/pdf, the file /getpdf/<snapshot> serves), parsed by the builder (parse_pdf.py with PyMuPDF 2.0, as the build; a PDF already read is not parsed again) and rendered (build.version_files) against the law's folder at the tip, file for file, spacing aside (the builder's rule: typesetting alone is never a change)",
     "ok": true,
